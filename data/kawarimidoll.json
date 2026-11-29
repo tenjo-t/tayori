@@ -4,10 +4,24 @@
   "description": "first of all, kawarimidoll",
   "items": [
     {
+      "title": "YAMLからbash用CLIを生成するbashlyが良さげかも",
+      "link": "https://kawarimidoll.com/posts/202611291/",
+      "pubDate": "2026-11-29T00:00:00.000Z",
+      "contentSnippet": "YAMLの設定からbashのコマンドラインツールを生成するbashlyの紹介です。",
+      "param": "kawarimidoll"
+    },
+    {
       "title": "DNSの反映状況をターミナルの世界地図で見るdnsglobeが良さげかも",
       "link": "https://kawarimidoll.com/posts/202611281/",
       "pubDate": "2026-11-28T00:00:00.000Z",
       "contentSnippet": "世界中のDNSリゾルバへ並列に問い合わせ、回答の違いを地図に描くTUIツールdnsglobeの紹介です。",
+      "param": "kawarimidoll"
+    },
+    {
+      "title": "rsyncを安全に叩けるTUIのlazyrsyncが良さげかも",
+      "link": "https://kawarimidoll.com/posts/202611282/",
+      "pubDate": "2026-11-28T00:00:00.000Z",
+      "contentSnippet": "プロファイルとdry-runの差分表示でrsyncを扱いやすくするTUIのlazyrsyncの紹介です。",
       "param": "kawarimidoll"
     },
     {
