@@ -4,10 +4,24 @@
   "description": "first of all, kawarimidoll",
   "items": [
     {
+      "title": "Finderのサイドバーに好きなアイコンを表示できるSidebarFavoritesが良さげかも",
+      "link": "https://kawarimidoll.com/posts/202611301/",
+      "pubDate": "2026-11-30T00:00:00.000Z",
+      "contentSnippet": "macOSのFinderのサイドバーに並ぶフォルダへ好きなSVGアイコンを付けられるSidebarFavoritesの紹介です。",
+      "param": "kawarimidoll"
+    },
+    {
       "title": "YAMLからbash用CLIを生成するbashlyが良さげかも",
       "link": "https://kawarimidoll.com/posts/202611291/",
       "pubDate": "2026-11-29T00:00:00.000Z",
       "contentSnippet": "YAMLの設定からbashのコマンドラインツールを生成するbashlyの紹介です。",
+      "param": "kawarimidoll"
+    },
+    {
+      "title": "CSVやJSONをターミナルに合わせてカラフルに表示するtennisが良さげかも",
+      "link": "https://kawarimidoll.com/posts/202611292/",
+      "pubDate": "2026-11-29T00:00:00.000Z",
+      "contentSnippet": "CSVやJSON、SQLiteのデータを、ターミナルの幅と配色へ合わせて見やすい表で出力するCLIのtennisの紹介です。",
       "param": "kawarimidoll"
     },
     {
