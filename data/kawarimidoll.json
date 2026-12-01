@@ -4,10 +4,24 @@
   "description": "first of all, kawarimidoll",
   "items": [
     {
+      "title": "重たいファイルをターミナルで探して選べるgoduが良さげかも",
+      "link": "https://kawarimidoll.com/posts/202612011/",
+      "pubDate": "2026-12-01T00:00:00.000Z",
+      "contentSnippet": "容量の大きいファイルやフォルダをターミナルで探し、選んだもののパスを出力して削除や移動のコマンドに渡せるTUIのgoduの紹介です。",
+      "param": "kawarimidoll"
+    },
+    {
       "title": "Finderのサイドバーに好きなアイコンを表示できるSidebarFavoritesが良さげかも",
       "link": "https://kawarimidoll.com/posts/202611301/",
       "pubDate": "2026-11-30T00:00:00.000Z",
       "contentSnippet": "macOSのFinderのサイドバーに並ぶフォルダへ好きなSVGアイコンを付けられるSidebarFavoritesの紹介です。",
+      "param": "kawarimidoll"
+    },
+    {
+      "title": "Goの依存関係を可視化できるgodaが良さげかも",
+      "link": "https://kawarimidoll.com/posts/202611302/",
+      "pubDate": "2026-11-30T00:00:00.000Z",
+      "contentSnippet": "Goのバイナリのどこが大きいか・それをどこが使っているのかを可視化して辿れるgodaの紹介です。",
       "param": "kawarimidoll"
     },
     {

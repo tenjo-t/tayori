@@ -3,6 +3,13 @@
   "title": "blog.jxck.io",
   "items": [
     {
+      "title": "次世代 Web カンファレンス 2027 開催告知",
+      "link": "https://blog.jxck.io/entries/2026-11-30/next-web-conf-2027.html",
+      "pubDate": "2026-11-30T00:00:00.000Z",
+      "contentSnippet": "2027/6/19(土) に、4 回目となる「次世代 Web カンファレンス」を開催します。名称: 次世代 Web カンファレンス 2027日時: 2027/6/19(土)場所: サイボウズ参加費: 無料配信: なしアーカイブ: なし懇親会",
+      "param": "blog_jxck"
+    },
+    {
       "title": "Verifiable Credentials による個人情報収集の最小化",
       "link": "https://blog.jxck.io/entries/2026-11-27/verifiable-credentials.html",
       "pubDate": "2026-11-27T00:00:00.000Z",
