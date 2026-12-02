@@ -4,10 +4,24 @@
   "description": "first of all, kawarimidoll",
   "items": [
     {
+      "title": "スペースキーでフォルダやZIPの中身を覗けるXRayが良さげかも",
+      "link": "https://kawarimidoll.com/posts/202612021/",
+      "pubDate": "2026-12-02T00:00:00.000Z",
+      "contentSnippet": "macOSのQuick Lookで、フォルダや圧縮ファイルの中身の一覧・プレビューができるXRayの紹介です。",
+      "param": "kawarimidoll"
+    },
+    {
       "title": "重たいファイルをターミナルで探して選べるgoduが良さげかも",
       "link": "https://kawarimidoll.com/posts/202612011/",
       "pubDate": "2026-12-01T00:00:00.000Z",
       "contentSnippet": "容量の大きいファイルやフォルダをターミナルで探し、選んだもののパスを出力して削除や移動のコマンドに渡せるTUIのgoduの紹介です。",
+      "param": "kawarimidoll"
+    },
+    {
+      "title": "どのモニタにもDockを出せるMultiScreenDockが良さげかも",
+      "link": "https://kawarimidoll.com/posts/202612012/",
+      "pubDate": "2026-12-01T00:00:00.000Z",
+      "contentSnippet": "接続しているモニタそれぞれにDockと同じ中身のバーを表示するMultiScreenDockの紹介です。",
       "param": "kawarimidoll"
     },
     {
