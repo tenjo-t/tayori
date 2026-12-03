@@ -3,6 +3,34 @@
   "title": "gihyo.jp",
   "items": [
     {
+      "title": "大型アップデートの代償？ 11月アップデート後のPixel不具合報告を仕分ける",
+      "link": "https://gihyo.jp/article/2026/12/android-weekly-topics-261203?utm_source=feed",
+      "pubDate": "2026-12-02T23:55:00.000Z",
+      "contentSnippet": "2026年11月10日に配信が始まったアップデートの適用後、Pixelでカメラが使えなくなるなどの不具合報告が相次いでいます。報告の水準はそろっておらず、Googleが調査や対応を認めたものと利用者の報告段階にとどまるものが混ざっているため",
+      "param": "gihyo_jp"
+    },
+    {
+      "title": "Sakana AI、Sakana Chatを利用できる公式アプリをiOSとAndroid向けに公開",
+      "link": "https://gihyo.jp/article/2026/12/sakana-chat-mobile-app?utm_source=feed",
+      "pubDate": "2026-12-02T10:08:09.000Z",
+      "contentSnippet": "Sakana AIは2026年12月2日、公式モバイルアプリ「Sakana AIアプリ」をiOSとAndroid向けに公開した。3月からWebで提供してきた対話型AIサービス「Sakana Chat」を、スマートフォンのアプリでも利用できる",
+      "param": "gihyo_jp"
+    },
+    {
+      "title": "Laravel、Rust向けWebフレームワーク「Laravel Rust」のベータ版を公開",
+      "link": "https://gihyo.jp/article/2026/12/laravel-rust?utm_source=feed",
+      "pubDate": "2026-12-02T06:51:22.000Z",
+      "contentSnippet": "Laravelは2026年12月1日、Rust向けのWebフレームワーク「Laravel Rust」のベータ版を公開した。ルーティングや認証、データベース操作、バックグラウンド処理用のキューなど、PHP版の機能の大半を備える。",
+      "param": "gihyo_jp"
+    },
+    {
+      "title": "Amazon、推論モデル「Ergo」をオープンウェイトで公開",
+      "link": "https://gihyo.jp/article/2026/12/amazon-ergo?utm_source=feed",
+      "pubDate": "2026-12-02T04:41:28.000Z",
+      "contentSnippet": "Amazonは2026年12月1日、ソフトウェア開発やAIエージェントによる業務の自動化に向けた推論モデル「Amazon Ergo」をオープンウェイトで公開した。同社は、推論の速さと利用コストの低さをErgoの特長に挙げている。",
+      "param": "gihyo_jp"
+    },
+    {
       "title": "第4回　Geminiがアプリを操作する。スクリーンオートメーション日本語版の実力",
       "link": "https://gihyo.jp/article/2026/12/gemini-intelligence-04?utm_source=feed",
       "pubDate": "2026-12-02T00:25:00.000Z",
@@ -7920,17 +7948,17 @@
       "param": "gihyo_jp"
     },
     {
-      "title": "自由か、それとも安全か。Androidで開発者認定を導入",
-      "link": "https://gihyo.jp/article/2025/09/android-weekly-topics-250904?utm_source=feed",
-      "pubDate": "2025-09-04T00:07:00.000Z",
-      "contentSnippet": "8月26日、GoogleはAndroid Developer BlogでPlayストア外からアプリをインストールする「サイドロード」の安全性を高めるために、開発者認証制度（Developer Verification）を導入する計画を発表し",
-      "param": "gihyo_jp"
-    },
-    {
       "title": "みてね写真プリントML自動提案の仕組み",
       "link": "https://gihyo.jp/article/2025/09/mitene-12-printphoto?utm_source=feed",
       "pubDate": "2025-09-04T00:07:00.000Z",
       "contentSnippet": "みてね×gihyo.jpスペシャル企画。12回目はML自動提案による写真プリントの仕組みについて解説します。",
+      "param": "gihyo_jp"
+    },
+    {
+      "title": "自由か、それとも安全か。Androidで開発者認定を導入",
+      "link": "https://gihyo.jp/article/2025/09/android-weekly-topics-250904?utm_source=feed",
+      "pubDate": "2025-09-04T00:07:00.000Z",
+      "contentSnippet": "8月26日、GoogleはAndroid Developer BlogでPlayストア外からアプリをインストールする「サイドロード」の安全性を高めるために、開発者認証制度（Developer Verification）を導入する計画を発表し",
       "param": "gihyo_jp"
     },
     {
@@ -8291,17 +8319,17 @@
       "param": "gihyo_jp"
     },
     {
-      "title": "コンテクストから始まるプレイドのAI技術戦略――AIを最大活用するための技術とエンジニアチーム",
-      "link": "https://gihyo.jp/article/2025/08/plaid-ai?utm_source=feed",
-      "pubDate": "2025-08-07T00:00:00.000Z",
-      "contentSnippet": "「データによって人の価値を最大化する」をミッションに掲げるプレイドは、企業への支援を通じて、そこで生成・解析されるデータを生活者一人ひとりの体験価値に還元していくことを目指し、データと技術を最大限活用したプロダクトやソリューションを日々開発",
-      "param": "gihyo_jp"
-    },
-    {
       "title": "Android XRとGeminiの組み合わせで起こる化学変化とは",
       "link": "https://gihyo.jp/article/2025/08/android-weekly-topics-250807?utm_source=feed",
       "pubDate": "2025-08-07T00:00:00.000Z",
       "contentSnippet": "Android XRは、Project Moohanの名前で呼ばれており、Samsungがデバイスを開発中で、2025年内（Q3からQ4）には発売されるとされています。",
+      "param": "gihyo_jp"
+    },
+    {
+      "title": "コンテクストから始まるプレイドのAI技術戦略――AIを最大活用するための技術とエンジニアチーム",
+      "link": "https://gihyo.jp/article/2025/08/plaid-ai?utm_source=feed",
+      "pubDate": "2025-08-07T00:00:00.000Z",
+      "contentSnippet": "「データによって人の価値を最大化する」をミッションに掲げるプレイドは、企業への支援を通じて、そこで生成・解析されるデータを生活者一人ひとりの体験価値に還元していくことを目指し、データと技術を最大限活用したプロダクトやソリューションを日々開発",
       "param": "gihyo_jp"
     },
     {
@@ -8529,17 +8557,17 @@
       "param": "gihyo_jp"
     },
     {
-      "title": "LangChain4jを使ってみよう",
-      "link": "https://gihyo.jp/article/2025/07/start-java-ai-programming-02?utm_source=feed",
-      "pubDate": "2025-07-24T00:00:00.000Z",
-      "contentSnippet": "今回は、LLMへの接続に必要な処理を共通化する定番ライブラリであるLangChain4jを使ってチャットアプリを作っていきます。",
-      "param": "gihyo_jp"
-    },
-    {
       "title": "Chrome OSとAndroidの統合、Made by Googleイベントなど",
       "link": "https://gihyo.jp/article/2025/07/android-weekly-topics-250724?utm_source=feed",
       "pubDate": "2025-07-24T00:00:00.000Z",
       "contentSnippet": "今週は、小ネタながらAndroid関連の話題がいくつかあったので、気になるものをピックアップしていきます。",
+      "param": "gihyo_jp"
+    },
+    {
+      "title": "LangChain4jを使ってみよう",
+      "link": "https://gihyo.jp/article/2025/07/start-java-ai-programming-02?utm_source=feed",
+      "pubDate": "2025-07-24T00:00:00.000Z",
+      "contentSnippet": "今回は、LLMへの接続に必要な処理を共通化する定番ライブラリであるLangChain4jを使ってチャットアプリを作っていきます。",
       "param": "gihyo_jp"
     },
     {
@@ -9033,17 +9061,17 @@
       "param": "gihyo_jp"
     },
     {
-      "title": "第868回　UbuntuでAMD Radeon RX 9060 XTを使用する",
-      "link": "https://gihyo.jp/admin/serial/01/ubuntu-recipe/0868?utm_source=feed",
-      "pubDate": "2025-06-24T23:59:00.000Z",
-      "contentSnippet": "今回はASRock DeskMeet X300にRD-RX9060XT-E16GB/DFを取り付け、Ubuntu 24.04 LTSを使用する方法を紹介します。",
-      "param": "gihyo_jp"
-    },
-    {
       "title": "3DPでキューブパズルを自作してみる(1) ～構造の理解～",
       "link": "https://gihyo.jp/article/2025/06/3dp-jungle-12?utm_source=feed",
       "pubDate": "2025-06-24T23:59:00.000Z",
       "contentSnippet": "今回から数回にわたり、私がルービックキューブを模したおもちゃを3DPで自作した際の工程を紹介します。",
+      "param": "gihyo_jp"
+    },
+    {
+      "title": "第868回　UbuntuでAMD Radeon RX 9060 XTを使用する",
+      "link": "https://gihyo.jp/admin/serial/01/ubuntu-recipe/0868?utm_source=feed",
+      "pubDate": "2025-06-24T23:59:00.000Z",
+      "contentSnippet": "今回はASRock DeskMeet X300にRD-RX9060XT-E16GB/DFを取り付け、Ubuntu 24.04 LTSを使用する方法を紹介します。",
       "param": "gihyo_jp"
     },
     {

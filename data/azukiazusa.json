@@ -4,6 +4,20 @@
   "description": "Web フロントエンド要素多めの技術ブログです。週に1度更新されます。",
   "items": [
     {
+      "title": "Rust 製 Web フレームワーク Laravel Rust を試してみた",
+      "link": "https://azukiazusa.dev/blog/try-laravel-rust",
+      "pubDate": "2026-12-02T08:03:00.000Z",
+      "contentSnippet": "Laravel Rust は、Axum と Tokio 上に Laravel の規約とコンパイル時チェックを統合した公式の Rust 製 Web フレームワークです。この記事では、タスク管理の CRUD を実装して試してみた様子を紹介します",
+      "param": "azukiazusa"
+    },
+    {
+      "title": "Effect ベースの UI ライブラリ Effect UI を試してみる",
+      "link": "https://azukiazusa.dev/blog/try-effect-ui",
+      "pubDate": "2026-12-01T10:29:00.000Z",
+      "contentSnippet": "Effect UI は Effect と Elm Architecture を組み合わせた TypeScript 製の UI ライブラリです。この記事ではタスク管理アプリを作りながら、Model・Message・update・view によ",
+      "param": "azukiazusa"
+    },
+    {
       "title": "TypeScript 製プロパティベーステストフレームワーク fast-check 入門",
       "link": "https://azukiazusa.dev/blog/fast-check-property-based-testing",
       "pubDate": "2026-11-30T10:35:00.000Z",
@@ -2629,17 +2643,17 @@
       "param": "azukiazusa"
     },
     {
-      "title": "TypeScript + ESModules の開発環境をシュッと作る",
-      "link": "https://azukiazusa.dev/blog/typescript-esmodules",
-      "pubDate": "2023-02-18T15:00:00.000Z",
-      "contentSnippet": "ほぼ設定なしで TypeScript + ESModules の開発環境をシュッと作る時のレシピです。",
-      "param": "azukiazusa"
-    },
-    {
       "title": "Web アプリケーションエンジニアのためのウェブアクセシビリティの基礎",
       "link": "https://azukiazusa.dev/blog/web-accessibility-basics-every-web-application-engineer-needs-to-know",
       "pubDate": "2023-02-18T15:00:00.000Z",
       "contentSnippet": "ウェブアプリケーションエンジニアを対象に、アクセシビリティの対応について解説した記事。アクセシビリティを向上させるためには、正しいHTMLの書き方が必要である。HTML要素には、アクセシビリティに関する機能が元々備わっているため、適切なHT",
+      "param": "azukiazusa"
+    },
+    {
+      "title": "TypeScript + ESModules の開発環境をシュッと作る",
+      "link": "https://azukiazusa.dev/blog/typescript-esmodules",
+      "pubDate": "2023-02-18T15:00:00.000Z",
+      "contentSnippet": "ほぼ設定なしで TypeScript + ESModules の開発環境をシュッと作る時のレシピです。",
       "param": "azukiazusa"
     },
     {

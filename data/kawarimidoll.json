@@ -4,10 +4,24 @@
   "description": "first of all, kawarimidoll",
   "items": [
     {
+      "title": "2ペイン式の全部入りターミナルファイラーRat Commanderが良さげかも",
+      "link": "https://kawarimidoll.com/posts/202612031/",
+      "pubDate": "2026-12-03T00:00:00.000Z",
+      "contentSnippet": "ビューアやアーカイブ閲覧などを1つのバイナリに入れたRust製のターミナルファイラーRat Commanderの紹介です。",
+      "param": "kawarimidoll"
+    },
+    {
       "title": "スペースキーでフォルダやZIPの中身を覗けるXRayが良さげかも",
       "link": "https://kawarimidoll.com/posts/202612021/",
       "pubDate": "2026-12-02T00:00:00.000Z",
       "contentSnippet": "macOSのQuick Lookで、フォルダや圧縮ファイルの中身の一覧・プレビューができるXRayの紹介です。",
+      "param": "kawarimidoll"
+    },
+    {
+      "title": "Wi-Fiとバッテリーと音量を1つのアイコンで見られるStatus Trioが良さげかも",
+      "link": "https://kawarimidoll.com/posts/202612022/",
+      "pubDate": "2026-12-02T00:00:00.000Z",
+      "contentSnippet": "メニューバーやDockにWi-Fiの接続状態・バッテリー残量・音量をまとめたアイコンを表示するmacOSアプリStatus Trioの紹介です。",
       "param": "kawarimidoll"
     },
     {
