@@ -3,6 +3,48 @@
   "title": "gihyo.jp",
   "items": [
     {
+      "title": "RTX Spark向けUbuntu concept、QuectelとCanonicalの提携、tenacious Snapshot 1のリリース、EpicのEAC Linux v2",
+      "link": "https://gihyo.jp/admin/clip/01/ubuntu-topics/202612/04?utm_source=feed",
+      "pubDate": "2026-12-04T00:46:00.000Z",
+      "contentSnippet": "NVIDIAのRTX Sparkは、最大128GBのユニファイドメモリとともにGrace CPUとBlackwell RTX GPUを搭載した、ARMベースの超高性能ノートPC向けプラットフォームです。このRTX Spark向けに、Ubun",
+      "param": "gihyo_jp"
+    },
+    {
+      "title": "第1回 アプリケーションを何をもって「妥当」とするか  ―Claude Shipの活用を例にして―",
+      "link": "https://gihyo.jp/article/2026/12/next-dev-with-claude-code-01?utm_source=feed",
+      "pubDate": "2026-12-04T00:05:00.000Z",
+      "contentSnippet": "「Claude Code」は、コマンドライン上で動くLLMによるAI開発支援ツールです。 本連載では、刻々と変わるAIとClaude Codeの情報をキャッチアップし、エンジニアの目線から注目機能やその動作原理、また現場で役立つTIPS、エ",
+      "param": "gihyo_jp"
+    },
+    {
+      "title": "Web通信技術の枠を超えて ―QUIC、Linux 7.5でカーネルに実装へ",
+      "link": "https://gihyo.jp/article/2026/12/daily-linux-261204?utm_source=feed",
+      "pubDate": "2026-12-04T00:01:00.000Z",
+      "contentSnippet": "現在、2026年最後のLinuxカーネルとなる「Linux 7.4」のリリースに向けて順調にRC（リリース候補版）が展開されているが、その次のバージョンであり、2027年最初のリリースとなる予定の「Linux 7.5」に関しても新しい機能の",
+      "param": "gihyo_jp"
+    },
+    {
+      "title": "LLMにRISC-Vコンピューターを組み込みLinuxを起動する「QwenLinux」",
+      "link": "https://gihyo.jp/article/2026/12/qwenlinux?utm_source=feed",
+      "pubDate": "2026-12-03T07:05:00.000Z",
+      "contentSnippet": "Fermion Researchの研究チームは2026年12月2日、大規模言語モデルQwen3.5-0.8Bに32ビットのRISC-Vコンピューターを組み込み、その内部でLinuxを起動する実験「QwenLinux」を発表した。",
+      "param": "gihyo_jp"
+    },
+    {
+      "title": "Laravel、Go向けWebフレームワーク「Laravel Go」のベータ版を公開",
+      "link": "https://gihyo.jp/article/2026/12/laravel-go?utm_source=feed",
+      "pubDate": "2026-12-03T06:48:07.000Z",
+      "contentSnippet": "Laravelは2026年12月2日、Go向けのWebフレームワーク「Laravel Go」の最初のベータ版を公開した。Go版はルーティングや認証、データベース操作、ジョブキューを標準で備える。",
+      "param": "gihyo_jp"
+    },
+    {
+      "title": "Google、リアルタイムの音声対話、音声翻訳の品質と速度を大幅に向上させた新モデル「Gemini 4 Live」「Gemini 4 Live Translate」を発表",
+      "link": "https://gihyo.jp/article/2026/12/gemini-4-live-gemini-4-live-translate?utm_source=feed",
+      "pubDate": "2026-12-03T03:08:00.000Z",
+      "contentSnippet": "Googleは2026年12月2日、リアルタイムの音声対話向けモデル「Gemini 4 Live」と音声翻訳モデル「Gemini 4 Live Translate」を発表した。",
+      "param": "gihyo_jp"
+    },
+    {
       "title": "大型アップデートの代償？ 11月アップデート後のPixel不具合報告を仕分ける",
       "link": "https://gihyo.jp/article/2026/12/android-weekly-topics-261203?utm_source=feed",
       "pubDate": "2026-12-02T23:55:00.000Z",
@@ -7948,17 +7990,17 @@
       "param": "gihyo_jp"
     },
     {
-      "title": "みてね写真プリントML自動提案の仕組み",
-      "link": "https://gihyo.jp/article/2025/09/mitene-12-printphoto?utm_source=feed",
-      "pubDate": "2025-09-04T00:07:00.000Z",
-      "contentSnippet": "みてね×gihyo.jpスペシャル企画。12回目はML自動提案による写真プリントの仕組みについて解説します。",
-      "param": "gihyo_jp"
-    },
-    {
       "title": "自由か、それとも安全か。Androidで開発者認定を導入",
       "link": "https://gihyo.jp/article/2025/09/android-weekly-topics-250904?utm_source=feed",
       "pubDate": "2025-09-04T00:07:00.000Z",
       "contentSnippet": "8月26日、GoogleはAndroid Developer BlogでPlayストア外からアプリをインストールする「サイドロード」の安全性を高めるために、開発者認証制度（Developer Verification）を導入する計画を発表し",
+      "param": "gihyo_jp"
+    },
+    {
+      "title": "みてね写真プリントML自動提案の仕組み",
+      "link": "https://gihyo.jp/article/2025/09/mitene-12-printphoto?utm_source=feed",
+      "pubDate": "2025-09-04T00:07:00.000Z",
+      "contentSnippet": "みてね×gihyo.jpスペシャル企画。12回目はML自動提案による写真プリントの仕組みについて解説します。",
       "param": "gihyo_jp"
     },
     {
@@ -8319,17 +8361,17 @@
       "param": "gihyo_jp"
     },
     {
-      "title": "Android XRとGeminiの組み合わせで起こる化学変化とは",
-      "link": "https://gihyo.jp/article/2025/08/android-weekly-topics-250807?utm_source=feed",
-      "pubDate": "2025-08-07T00:00:00.000Z",
-      "contentSnippet": "Android XRは、Project Moohanの名前で呼ばれており、Samsungがデバイスを開発中で、2025年内（Q3からQ4）には発売されるとされています。",
-      "param": "gihyo_jp"
-    },
-    {
       "title": "コンテクストから始まるプレイドのAI技術戦略――AIを最大活用するための技術とエンジニアチーム",
       "link": "https://gihyo.jp/article/2025/08/plaid-ai?utm_source=feed",
       "pubDate": "2025-08-07T00:00:00.000Z",
       "contentSnippet": "「データによって人の価値を最大化する」をミッションに掲げるプレイドは、企業への支援を通じて、そこで生成・解析されるデータを生活者一人ひとりの体験価値に還元していくことを目指し、データと技術を最大限活用したプロダクトやソリューションを日々開発",
+      "param": "gihyo_jp"
+    },
+    {
+      "title": "Android XRとGeminiの組み合わせで起こる化学変化とは",
+      "link": "https://gihyo.jp/article/2025/08/android-weekly-topics-250807?utm_source=feed",
+      "pubDate": "2025-08-07T00:00:00.000Z",
+      "contentSnippet": "Android XRは、Project Moohanの名前で呼ばれており、Samsungがデバイスを開発中で、2025年内（Q3からQ4）には発売されるとされています。",
       "param": "gihyo_jp"
     },
     {
@@ -8557,17 +8599,17 @@
       "param": "gihyo_jp"
     },
     {
-      "title": "Chrome OSとAndroidの統合、Made by Googleイベントなど",
-      "link": "https://gihyo.jp/article/2025/07/android-weekly-topics-250724?utm_source=feed",
-      "pubDate": "2025-07-24T00:00:00.000Z",
-      "contentSnippet": "今週は、小ネタながらAndroid関連の話題がいくつかあったので、気になるものをピックアップしていきます。",
-      "param": "gihyo_jp"
-    },
-    {
       "title": "LangChain4jを使ってみよう",
       "link": "https://gihyo.jp/article/2025/07/start-java-ai-programming-02?utm_source=feed",
       "pubDate": "2025-07-24T00:00:00.000Z",
       "contentSnippet": "今回は、LLMへの接続に必要な処理を共通化する定番ライブラリであるLangChain4jを使ってチャットアプリを作っていきます。",
+      "param": "gihyo_jp"
+    },
+    {
+      "title": "Chrome OSとAndroidの統合、Made by Googleイベントなど",
+      "link": "https://gihyo.jp/article/2025/07/android-weekly-topics-250724?utm_source=feed",
+      "pubDate": "2025-07-24T00:00:00.000Z",
+      "contentSnippet": "今週は、小ネタながらAndroid関連の話題がいくつかあったので、気になるものをピックアップしていきます。",
       "param": "gihyo_jp"
     },
     {
@@ -9061,17 +9103,17 @@
       "param": "gihyo_jp"
     },
     {
-      "title": "3DPでキューブパズルを自作してみる(1) ～構造の理解～",
-      "link": "https://gihyo.jp/article/2025/06/3dp-jungle-12?utm_source=feed",
-      "pubDate": "2025-06-24T23:59:00.000Z",
-      "contentSnippet": "今回から数回にわたり、私がルービックキューブを模したおもちゃを3DPで自作した際の工程を紹介します。",
-      "param": "gihyo_jp"
-    },
-    {
       "title": "第868回　UbuntuでAMD Radeon RX 9060 XTを使用する",
       "link": "https://gihyo.jp/admin/serial/01/ubuntu-recipe/0868?utm_source=feed",
       "pubDate": "2025-06-24T23:59:00.000Z",
       "contentSnippet": "今回はASRock DeskMeet X300にRD-RX9060XT-E16GB/DFを取り付け、Ubuntu 24.04 LTSを使用する方法を紹介します。",
+      "param": "gihyo_jp"
+    },
+    {
+      "title": "3DPでキューブパズルを自作してみる(1) ～構造の理解～",
+      "link": "https://gihyo.jp/article/2025/06/3dp-jungle-12?utm_source=feed",
+      "pubDate": "2025-06-24T23:59:00.000Z",
+      "contentSnippet": "今回から数回にわたり、私がルービックキューブを模したおもちゃを3DPで自作した際の工程を紹介します。",
       "param": "gihyo_jp"
     },
     {

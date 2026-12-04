@@ -4,10 +4,24 @@
   "description": "first of all, kawarimidoll",
   "items": [
     {
+      "title": "macOSのアップデートで変わった設定を見つけられるSetShotが良さげかも",
+      "link": "https://kawarimidoll.com/posts/202612041/",
+      "pubDate": "2026-12-04T00:00:00.000Z",
+      "contentSnippet": "macOSの設定のスナップショットを撮って比較し、変わった設定とそれぞれの意味を教えてくれるSetShotの紹介です。",
+      "param": "kawarimidoll"
+    },
+    {
       "title": "2ペイン式の全部入りターミナルファイラーRat Commanderが良さげかも",
       "link": "https://kawarimidoll.com/posts/202612031/",
       "pubDate": "2026-12-03T00:00:00.000Z",
       "contentSnippet": "ビューアやアーカイブ閲覧などを1つのバイナリに入れたRust製のターミナルファイラーRat Commanderの紹介です。",
+      "param": "kawarimidoll"
+    },
+    {
+      "title": "macOSのメニューバーを自分好みに作り替えられるStableBarが良さげかも",
+      "link": "https://kawarimidoll.com/posts/202612032/",
+      "pubDate": "2026-12-03T00:00:00.000Z",
+      "contentSnippet": "macOSの画面上部に独自のテーマやウィジェットを持つメニューバーを表示できるStableBarの紹介です。",
       "param": "kawarimidoll"
     },
     {

@@ -4,6 +4,13 @@
   "description": "Web フロントエンド要素多めの技術ブログです。週に1度更新されます。",
   "items": [
     {
+      "title": "Next.js の Go Route Handlers（route.go）を試してみた",
+      "link": "https://azukiazusa.dev/blog/nextjs-go-routes",
+      "pubDate": "2026-12-03T01:29:00.000Z",
+      "contentSnippet": "Next.js 16.5 で実験的に導入された Go Route Handlers（route.go）は、App Router 配下に Go の net/http ベースの API エンドポイントを直接配置できる機能です。この記事では Go",
+      "param": "azukiazusa"
+    },
+    {
       "title": "Rust 製 Web フレームワーク Laravel Rust を試してみた",
       "link": "https://azukiazusa.dev/blog/try-laravel-rust",
       "pubDate": "2026-12-02T08:03:00.000Z",
