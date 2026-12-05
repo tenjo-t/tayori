@@ -4,10 +4,24 @@
   "description": "first of all, kawarimidoll",
   "items": [
     {
+      "title": "tmuxのようにペインを割ってDBを触れるsqlmuxが良さげかも",
+      "link": "https://kawarimidoll.com/posts/202612051/",
+      "pubDate": "2026-12-05T00:00:00.000Z",
+      "contentSnippet": "tmuxのようなセッションとペイン分割、Vim風キーバインドで操作できるTUIのDBクライアントsqlmuxの紹介です。",
+      "param": "kawarimidoll"
+    },
+    {
       "title": "macOSのアップデートで変わった設定を見つけられるSetShotが良さげかも",
       "link": "https://kawarimidoll.com/posts/202612041/",
       "pubDate": "2026-12-04T00:00:00.000Z",
       "contentSnippet": "macOSの設定のスナップショットを撮って比較し、変わった設定とそれぞれの意味を教えてくれるSetShotの紹介です。",
+      "param": "kawarimidoll"
+    },
+    {
+      "title": "ExcelやCSVのマシンリーダブル度を採点するデジタル庁のHarunobuが良さげかも",
+      "link": "https://kawarimidoll.com/posts/202612042/",
+      "pubDate": "2026-12-04T00:00:00.000Z",
+      "contentSnippet": "セル結合や表外のメモといった問題を見つけてくれるExcel・CSVの点検ツールHarunobuの紹介です。",
       "param": "kawarimidoll"
     },
     {

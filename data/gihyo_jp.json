@@ -3,6 +3,27 @@
   "title": "gihyo.jp",
   "items": [
     {
+      "title": "100万トークン対応の軽量マルチモーダルMoEモデルQwen4-35B-A3Bがリリース",
+      "link": "https://gihyo.jp/article/2026/12/qwen4-35b-a3b?utm_source=feed",
+      "pubDate": "2026-12-04T06:18:00.000Z",
+      "contentSnippet": "Alibaba Qwenは2026年12月3日、総パラメータ数35B、アクティブパラメータ数3BのマルチモーダルMoEモデルQwen4-35B-A3Bを発表、Apache 2.0ライセンスのもとオープンウェイト版を公開した。",
+      "param": "gihyo_jp"
+    },
+    {
+      "title": "Python 3.15で追加されたイミュータブルな辞書frozendictの紹介",
+      "link": "https://gihyo.jp/article/2026/12/monthly-python-2612?utm_source=feed",
+      "pubDate": "2026-12-04T02:34:00.000Z",
+      "contentSnippet": "今月の「Python Monthly Topics」は、Python 3.15で追加されたイミュータブル（変更不可能）な辞書frozendictについて紹介します。",
+      "param": "gihyo_jp"
+    },
+    {
+      "title": "OpenAIやAnthropicなど8社、耐量子暗号への早期移行を促す米政府の指針を支持 ——Cloudflareは移行完了目標を2029年から2027年末に前倒し",
+      "link": "https://gihyo.jp/article/2026/12/post-quantum-cryptography-joint-statement?utm_source=feed",
+      "pubDate": "2026-12-04T02:07:08.000Z",
+      "contentSnippet": "OpenAIやAnthropicなど8社は2026年12月2日、耐量子暗号（PQC）への早期移行を促す米政府の指針を強く支持する共同声明を発表した。耐量子暗号は、将来の量子コンピューターによる攻撃に備えた暗号技術で、現在のコンピューターでも",
+      "param": "gihyo_jp"
+    },
+    {
       "title": "RTX Spark向けUbuntu concept、QuectelとCanonicalの提携、tenacious Snapshot 1のリリース、EpicのEAC Linux v2",
       "link": "https://gihyo.jp/admin/clip/01/ubuntu-topics/202612/04?utm_source=feed",
       "pubDate": "2026-12-04T00:46:00.000Z",
@@ -14,6 +35,13 @@
       "link": "https://gihyo.jp/article/2026/12/next-dev-with-claude-code-01?utm_source=feed",
       "pubDate": "2026-12-04T00:05:00.000Z",
       "contentSnippet": "「Claude Code」は、コマンドライン上で動くLLMによるAI開発支援ツールです。 本連載では、刻々と変わるAIとClaude Codeの情報をキャッチアップし、エンジニアの目線から注目機能やその動作原理、また現場で役立つTIPS、エ",
+      "param": "gihyo_jp"
+    },
+    {
+      "title": "障害調査はなぜ迷子になるのか  ～仮説駆動の調査ループ、レイヤーごとの観るべき指標",
+      "link": "https://gihyo.jp/article/2026/12/system-fault-isolation-guide?utm_source=feed",
+      "pubDate": "2026-12-04T00:05:00.000Z",
+      "contentSnippet": "闇雲な障害対応を脱却するには、調査の型を身につけ、必要な道具をそろえておくことが重要です。本章では、「仮説駆動」の調査の進め方を解説し、その際に確認すべき指標をレイヤーごとに整理します。アラートが鳴っても落ち着いて原因を切り分け、対処できる",
       "param": "gihyo_jp"
     },
     {
@@ -7990,17 +8018,17 @@
       "param": "gihyo_jp"
     },
     {
-      "title": "自由か、それとも安全か。Androidで開発者認定を導入",
-      "link": "https://gihyo.jp/article/2025/09/android-weekly-topics-250904?utm_source=feed",
-      "pubDate": "2025-09-04T00:07:00.000Z",
-      "contentSnippet": "8月26日、GoogleはAndroid Developer BlogでPlayストア外からアプリをインストールする「サイドロード」の安全性を高めるために、開発者認証制度（Developer Verification）を導入する計画を発表し",
-      "param": "gihyo_jp"
-    },
-    {
       "title": "みてね写真プリントML自動提案の仕組み",
       "link": "https://gihyo.jp/article/2025/09/mitene-12-printphoto?utm_source=feed",
       "pubDate": "2025-09-04T00:07:00.000Z",
       "contentSnippet": "みてね×gihyo.jpスペシャル企画。12回目はML自動提案による写真プリントの仕組みについて解説します。",
+      "param": "gihyo_jp"
+    },
+    {
+      "title": "自由か、それとも安全か。Androidで開発者認定を導入",
+      "link": "https://gihyo.jp/article/2025/09/android-weekly-topics-250904?utm_source=feed",
+      "pubDate": "2025-09-04T00:07:00.000Z",
+      "contentSnippet": "8月26日、GoogleはAndroid Developer BlogでPlayストア外からアプリをインストールする「サイドロード」の安全性を高めるために、開発者認証制度（Developer Verification）を導入する計画を発表し",
       "param": "gihyo_jp"
     },
     {
@@ -8361,17 +8389,17 @@
       "param": "gihyo_jp"
     },
     {
-      "title": "コンテクストから始まるプレイドのAI技術戦略――AIを最大活用するための技術とエンジニアチーム",
-      "link": "https://gihyo.jp/article/2025/08/plaid-ai?utm_source=feed",
-      "pubDate": "2025-08-07T00:00:00.000Z",
-      "contentSnippet": "「データによって人の価値を最大化する」をミッションに掲げるプレイドは、企業への支援を通じて、そこで生成・解析されるデータを生活者一人ひとりの体験価値に還元していくことを目指し、データと技術を最大限活用したプロダクトやソリューションを日々開発",
-      "param": "gihyo_jp"
-    },
-    {
       "title": "Android XRとGeminiの組み合わせで起こる化学変化とは",
       "link": "https://gihyo.jp/article/2025/08/android-weekly-topics-250807?utm_source=feed",
       "pubDate": "2025-08-07T00:00:00.000Z",
       "contentSnippet": "Android XRは、Project Moohanの名前で呼ばれており、Samsungがデバイスを開発中で、2025年内（Q3からQ4）には発売されるとされています。",
+      "param": "gihyo_jp"
+    },
+    {
+      "title": "コンテクストから始まるプレイドのAI技術戦略――AIを最大活用するための技術とエンジニアチーム",
+      "link": "https://gihyo.jp/article/2025/08/plaid-ai?utm_source=feed",
+      "pubDate": "2025-08-07T00:00:00.000Z",
+      "contentSnippet": "「データによって人の価値を最大化する」をミッションに掲げるプレイドは、企業への支援を通じて、そこで生成・解析されるデータを生活者一人ひとりの体験価値に還元していくことを目指し、データと技術を最大限活用したプロダクトやソリューションを日々開発",
       "param": "gihyo_jp"
     },
     {
@@ -8599,17 +8627,17 @@
       "param": "gihyo_jp"
     },
     {
-      "title": "LangChain4jを使ってみよう",
-      "link": "https://gihyo.jp/article/2025/07/start-java-ai-programming-02?utm_source=feed",
-      "pubDate": "2025-07-24T00:00:00.000Z",
-      "contentSnippet": "今回は、LLMへの接続に必要な処理を共通化する定番ライブラリであるLangChain4jを使ってチャットアプリを作っていきます。",
-      "param": "gihyo_jp"
-    },
-    {
       "title": "Chrome OSとAndroidの統合、Made by Googleイベントなど",
       "link": "https://gihyo.jp/article/2025/07/android-weekly-topics-250724?utm_source=feed",
       "pubDate": "2025-07-24T00:00:00.000Z",
       "contentSnippet": "今週は、小ネタながらAndroid関連の話題がいくつかあったので、気になるものをピックアップしていきます。",
+      "param": "gihyo_jp"
+    },
+    {
+      "title": "LangChain4jを使ってみよう",
+      "link": "https://gihyo.jp/article/2025/07/start-java-ai-programming-02?utm_source=feed",
+      "pubDate": "2025-07-24T00:00:00.000Z",
+      "contentSnippet": "今回は、LLMへの接続に必要な処理を共通化する定番ライブラリであるLangChain4jを使ってチャットアプリを作っていきます。",
       "param": "gihyo_jp"
     },
     {
@@ -9103,17 +9131,17 @@
       "param": "gihyo_jp"
     },
     {
-      "title": "第868回　UbuntuでAMD Radeon RX 9060 XTを使用する",
-      "link": "https://gihyo.jp/admin/serial/01/ubuntu-recipe/0868?utm_source=feed",
-      "pubDate": "2025-06-24T23:59:00.000Z",
-      "contentSnippet": "今回はASRock DeskMeet X300にRD-RX9060XT-E16GB/DFを取り付け、Ubuntu 24.04 LTSを使用する方法を紹介します。",
-      "param": "gihyo_jp"
-    },
-    {
       "title": "3DPでキューブパズルを自作してみる(1) ～構造の理解～",
       "link": "https://gihyo.jp/article/2025/06/3dp-jungle-12?utm_source=feed",
       "pubDate": "2025-06-24T23:59:00.000Z",
       "contentSnippet": "今回から数回にわたり、私がルービックキューブを模したおもちゃを3DPで自作した際の工程を紹介します。",
+      "param": "gihyo_jp"
+    },
+    {
+      "title": "第868回　UbuntuでAMD Radeon RX 9060 XTを使用する",
+      "link": "https://gihyo.jp/admin/serial/01/ubuntu-recipe/0868?utm_source=feed",
+      "pubDate": "2025-06-24T23:59:00.000Z",
+      "contentSnippet": "今回はASRock DeskMeet X300にRD-RX9060XT-E16GB/DFを取り付け、Ubuntu 24.04 LTSを使用する方法を紹介します。",
       "param": "gihyo_jp"
     },
     {
