@@ -4,10 +4,24 @@
   "description": "first of all, kawarimidoll",
   "items": [
     {
+      "title": "スピーカーを使わずトラックパッドにしゃべらせるnospeakerが良さげかも",
+      "link": "https://kawarimidoll.com/posts/202612061/",
+      "pubDate": "2026-12-06T00:00:00.000Z",
+      "contentSnippet": "MacBookのトラックパッドの振動モーターで音を出すnospeakerの紹介です。",
+      "param": "kawarimidoll"
+    },
+    {
       "title": "tmuxのようにペインを割ってDBを触れるsqlmuxが良さげかも",
       "link": "https://kawarimidoll.com/posts/202612051/",
       "pubDate": "2026-12-05T00:00:00.000Z",
       "contentSnippet": "tmuxのようなセッションとペイン分割、Vim風キーバインドで操作できるTUIのDBクライアントsqlmuxの紹介です。",
+      "param": "kawarimidoll"
+    },
+    {
+      "title": "Apple Siliconの電力や温度をターミナルで見られるsiltopが良さげかも",
+      "link": "https://kawarimidoll.com/posts/202612052/",
+      "pubDate": "2026-12-05T00:00:00.000Z",
+      "contentSnippet": "CPUやGPUの負荷、電力、温度などを1画面で表示するApple Silicon Mac用システムモニタsiltopの紹介です。",
       "param": "kawarimidoll"
     },
     {

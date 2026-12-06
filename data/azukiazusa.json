@@ -4,6 +4,13 @@
   "description": "Web フロントエンド要素多めの技術ブログです。週に1度更新されます。",
   "items": [
     {
+      "title": "Void の OGP 画像生成（void/image）を試してみた",
+      "link": "https://azukiazusa.dev/blog/void-ogp-image-generation",
+      "pubDate": "2026-12-05T11:18:00.000Z",
+      "contentSnippet": "Void 1.13 で導入された void/image は、Satori のような独自レイアウトエンジンではなく、ローカルでは Chromium、本番では Cloudflare Browser Run を使って HTML から PNG を生",
+      "param": "azukiazusa"
+    },
+    {
       "title": "独立モデルとミューテーション検証で仕様を守る TanStack Oracles 入門",
       "link": "https://azukiazusa.dev/blog/tanstack-oracles",
       "pubDate": "2026-12-04T04:56:00.000Z",
