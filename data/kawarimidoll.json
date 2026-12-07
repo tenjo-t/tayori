@@ -4,10 +4,24 @@
   "description": "first of all, kawarimidoll",
   "items": [
     {
+      "title": "CalDAVで同期できるターミナル用カレンダーchroncalが良さげかも",
+      "link": "https://kawarimidoll.com/posts/202612071/",
+      "pubDate": "2026-12-07T00:00:00.000Z",
+      "contentSnippet": "予定・TODO・ジャーナルを手元のSQLiteに置き、CalDAVで同期できるターミナル用カレンダーchroncalの紹介です。",
+      "param": "kawarimidoll"
+    },
+    {
       "title": "スピーカーを使わずトラックパッドにしゃべらせるnospeakerが良さげかも",
       "link": "https://kawarimidoll.com/posts/202612061/",
       "pubDate": "2026-12-06T00:00:00.000Z",
       "contentSnippet": "MacBookのトラックパッドの振動モーターで音を出すnospeakerの紹介です。",
+      "param": "kawarimidoll"
+    },
+    {
+      "title": "AIエージェントにGUIアプリを操作させるagent-desktopが良さげかも",
+      "link": "https://kawarimidoll.com/posts/202612062/",
+      "pubDate": "2026-12-06T00:00:00.000Z",
+      "contentSnippet": "デスクトップアプリのアクセシビリティツリーをJSONで返し、AIエージェントが要素を指定して操作できるCLIのagent-desktopの紹介です。",
       "param": "kawarimidoll"
     },
     {
