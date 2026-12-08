@@ -4,6 +4,118 @@
   "description": "Zennのトピック「Rust」のRSSフィードです",
   "items": [
     {
+      "creator": "Embeded-ojisan",
+      "title": "RustのファームウェアRustedFirmware-Aについて調べてみた～概要編～\"",
+      "link": "https://zenn.dev/lowlvengineer/articles/149c628a32d993",
+      "pubDate": "2026-12-07T23:37:07.000Z",
+      "contentSnippet": "Arm Cortex-A 系 SoC の BSP、ブートローダー、Linux カーネルを扱い、リセット後の初期化や割り込みにはなじみがある読者を想定する。Arm の例外レベルとセキュリティ状態を整理し、Rusted Firmware-A（R",
+      "param": "zenn_rust"
+    },
+    {
+      "creator": "rizumita",
+      "title": "AIに書かせ、極小Rust核で証明する：要件・設計からドメイン専用言語(DSFL)まで検証する「xiryu（犀龍）」を公開した",
+      "link": "https://zenn.dev/caphtech/articles/xiryu-untrusted-ai-trusted-kernel-verification",
+      "pubDate": "2026-12-07T22:43:42.000Z",
+      "contentSnippet": "AIエージェントに状態遷移の設計やDBマイグレーションを書かせると、単体テストをすべて通したあとで「特定の手順で切り戻したときだけデータが欠ける」「別の操作と重なった瞬間にロックで止まる」といった不具合がすり抜けます。書く側もレビューする側",
+      "param": "zenn_rust"
+    },
+    {
+      "creator": "Wang Yuanlei",
+      "title": "単一バイナリの AI カスタマーサポートを VPS にデプロイした話（依存は PostgreSQL / Redis / Qdrant）",
+      "link": "https://zenn.dev/lni_wang/articles/5c1c34dd44a052",
+      "pubDate": "2026-12-07T17:38:51.000Z",
+      "contentSnippet": "個人開発で AI カスタマーサポートシステム Supervaxe を作っています。配布形態は単一のバイナリで、自分のサーバーに置いて運用するタイプのソフトウェアです。この記事では、一台の VPS にデプロイして H5 のチャットウィジェット",
+      "param": "zenn_rust"
+    },
+    {
+      "creator": "Satoshi Ebisawa",
+      "title": "自作の Rust 製暗号ツールを耐量子暗号（PQC）対応してみた — 規格も実装も揃っていて意外と簡単だった話",
+      "link": "https://zenn.dev/ebisawa/articles/5ecce3c2120705",
+      "pubDate": "2026-12-07T15:08:12.000Z",
+      "contentSnippet": "2026年12月に入り、耐量子暗号（PQC: Post-Quantum Cryptography）への移行を取り巻く空気が一気に変わりました。 米政府機関（ONCD・NSA・CISA）が、現在使われている一部の暗号に影響する発見を踏まえて官",
+      "param": "zenn_rust"
+    },
+    {
+      "creator": "aito",
+      "title": "Laravel RustでHello Worldを表示するまでに詰まった4つのこと",
+      "link": "https://zenn.dev/ait/articles/laravel-rust-hello-world-pitfalls",
+      "pubDate": "2026-12-07T14:15:15.000Z",
+      "contentSnippet": "2026年12月1日に、Laravelの書き方をRustで使えるフレームワーク「Laravel Rust」の最初のベータが公開されました。ルーティング、ミドルウェア、セッション、認証、モデル、キューなどをそろえたフルスタックのフレームワーク",
+      "param": "zenn_rust"
+    },
+    {
+      "creator": "Yuichi Okada",
+      "title": "Laravel Rust & Go 第1週まとめ：sqlx撤廃、Goの209ファイル整理、公式Flux Reactスターター",
+      "link": "https://zenn.dev/qalainau/articles/2026-12-07-laravel-rust-go-week-1",
+      "pubDate": "2026-12-07T11:51:10.000Z",
+      "contentSnippet": "12月1日に Laravel Rust、12月2日に Laravel Go のパブリックベータが公開されてから、毎日コードとベンチマークを触っています。 実際に追ってみて分かったのは、「公式発表や v0.2.0（12/4）のタグだけを見てい",
+      "param": "zenn_rust"
+    },
+    {
+      "creator": "shm",
+      "title": "Laravel Rustの開発生産性を検証していたら、本家のコンパイル性能を改善することになった",
+      "link": "https://zenn.dev/shm_7ec/articles/laravel-rust-compile-time",
+      "pubDate": "2026-12-07T11:13:34.000Z",
+      "contentSnippet": "2026年12月1日（米国時間）、Laravel の Rust 版である Laravel Rust のベータ版が公開されました。翌日には Laravel Go も公開されています。 Introducing Laravel for Rust ",
+      "param": "zenn_rust"
+    },
+    {
+      "creator": "yuki_uchida",
+      "title": "Media over QUICの相互接続試験リポジトリにmoq-wasmを登録した",
+      "link": "https://zenn.dev/yuki_uchida/articles/e1333f1fbfdb0e",
+      "pubDate": "2026-12-07T09:35:24.000Z",
+      "contentSnippet": "🎄この記事は NTT docomo Business Advent Calendar 2026とSkyWay Advent Calendar 2026の7日目の記事です🎄 こんにちは。NTT docomo BusinessでSkyWay",
+      "param": "zenn_rust"
+    },
+    {
+      "creator": "moriyoshi_kasuga",
+      "title": "型の表現力はタダ: Rustのニッチ最適化を追う【第4部: ニッチ最適化の実践パターン】",
+      "link": "https://zenn.dev/fast/articles/f5749e6de679fb",
+      "pubDate": "2026-12-07T08:00:07.000Z",
+      "contentSnippet": "このシリーズは全4部構成です（本記事で完結）。 第1部: メモリレイアウトの観察 第2部: MIR・LLVM IR・ASMを追う 第3部: コンパイラ内部を読む 第4部: ニッチ最適化の実践パターン（本記事） こんにちは、moriです。 フ",
+      "param": "zenn_rust"
+    },
+    {
+      "creator": "ZeroOS & LongMemOS Engineering",
+      "title": "即時403 Fail-Closed失効と19.11ms熱召回検証：ZeroOS v2.0.0-GA・LongMemOS統合ガイド",
+      "link": "https://zenn.dev/zeroos_fidwell/articles/3a723985588897",
+      "pubDate": "2026-12-07T07:30:07.000Z",
+      "contentSnippet": "AIエージェントを業務システムやマルチテナント環境へ組み込む際、メモリ層の参照レイテンシと権限失効の即時性は運用上の重要要件となります。アクセス権を剥奪したセッションがキャッシュやフォールバック経路を通じて過去コンテキストを読み取れてしまう",
+      "param": "zenn_rust"
+    },
+    {
+      "creator": "hideyuki",
+      "title": "曲がり角まであと何秒？逆伝播を手で書いた小さなニューラルネットをRustでiPhoneに入れた",
+      "link": "https://zenn.dev/tamai_hideyuki/articles/rust-tiny-neural-net-on-iphone",
+      "pubDate": "2026-12-07T06:14:42.000Z",
+      "contentSnippet": "原付二種（125cc以下のバイク）向けに、通信なしで動く iPhone の音声ナビを作っている。アプリは Expo（React Native）で作り、ルートの計算などは iPhone の中で行う。 このナビの走行記録を使って、Rust の勉",
+      "param": "zenn_rust"
+    },
+    {
+      "creator": "ふじき　てつはる",
+      "title": "CardputerZero の内蔵 LCD ターミナルで日本語入力できる PTY FEP を Rust で書いた",
+      "link": "https://zenn.dev/lafine/articles/67d0bfb17af651",
+      "pubDate": "2026-12-07T04:10:38.000Z",
+      "contentSnippet": "M5Stack の CardputerZero は Raspberry Pi Compute Module 0（aarch64）と 320×170 の 1.9 インチ LCD、46 キーの物理キーボードを備えたポケットサイズの Linux ",
+      "param": "zenn_rust"
+    },
+    {
+      "creator": "KitWorks Lab",
+      "title": "配列ソートで9.4倍速：CPU分岐予測の正体とブランチレスの罠",
+      "link": "https://zenn.dev/kitworks/articles/decaab28d31ec1",
+      "pubDate": "2026-12-07T04:05:43.000Z",
+      "contentSnippet": "「ランダムな配列をソートするだけで、同じループが数倍速くなる」。 Stack Overflow で一番有名なこの現象を、最新の Rust と Zen 5 CPU でそのまま試したことはありますか？ 実際に AMD Ryzen 9 9950X",
+      "param": "zenn_rust"
+    },
+    {
+      "creator": "Esperanza",
+      "title": "QEMUとRenodeで自動化する組み込みEdge AIのCI/CDパイプライン",
+      "link": "https://zenn.dev/esperanza/articles/auto-20261205-104208",
+      "pubDate": "2026-12-07T02:14:48.000Z",
+      "contentSnippet": "組み込みエッジAI（TinyML）の開発現場において、最大のボトルネックになりがちなのが**「実機に依存したテスト環境」と「ハードウェア準備の遅れによるプロセスの停滞」**です。 モデルの量子化や最適化（TensorFlow Lite fo",
+      "param": "zenn_rust"
+    },
+    {
       "creator": "akitenkrad",
       "title": "再現実装: Dynamic Models of Segregation (1) Spatial Proximity Model",
       "link": "https://zenn.dev/akitenkrad/articles/ppxgz1vcn9iofs",
@@ -37,7 +149,7 @@
     },
     {
       "creator": "otinpan",
-      "title": "【KaniVolcanoEngine】自作ゲームエンジンにSkeletal Animationを組み込む",
+      "title": "自作ゲームエンジンにSkeletal Animationを組み込む [KaniVolcanoEngine]",
       "link": "https://zenn.dev/otinpan/articles/d5afde33ab27e7",
       "pubDate": "2026-12-06T13:38:37.000Z",
       "contentSnippet": "RustとVulkanで開発している自作ゲームエンジンKaniVolcanoEngineのv0.8.1で、glTF/GLBモデルのSkeletal Animationに対応しました。 glTFとアニメーションについてはこちらをご覧ください。",
@@ -645,18 +757,18 @@
     },
     {
       "creator": "tyanakaz",
-      "title": "Cargoで依存の更新を「公開から3日以上たった版」に絞る",
-      "link": "https://zenn.dev/tyanakaz/articles/2f964d7f0d73b6",
-      "pubDate": "2026-11-29T23:03:15.000Z",
-      "contentSnippet": "昨日出た最新版を、今朝の更新PRで拾うか。Rust 1.100に同梱されたCargoでは、依存の公開から何日待つかを設定できます。公開日時が分かる2つの版が、どちらもバージョン要件を満たす場合で比べてみます。 プロジェクトの .cargo/",
-      "param": "zenn_rust"
-    },
-    {
-      "creator": "tyanakaz",
       "title": "Cargo.tomlに残った依存の消し忘れを、Cargoが教えてくれるようになった",
       "link": "https://zenn.dev/tyanakaz/articles/87eb420cfd89f2",
       "pubDate": "2026-11-29T23:03:15.000Z",
       "contentSnippet": "ログ出力を削除したPRで、use と呼び出し元は消したのに、Cargo.toml に tracing-subscriber が残っている。ビルドが通るので、レビューでも見落としやすい変更です。 次の3行で「依存は登録されているのに、コードの",
+      "param": "zenn_rust"
+    },
+    {
+      "creator": "tyanakaz",
+      "title": "Cargoで依存の更新を「公開から3日以上たった版」に絞る",
+      "link": "https://zenn.dev/tyanakaz/articles/2f964d7f0d73b6",
+      "pubDate": "2026-11-29T23:03:15.000Z",
+      "contentSnippet": "昨日出た最新版を、今朝の更新PRで拾うか。Rust 1.100に同梱されたCargoでは、依存の公開から何日待つかを設定できます。公開日時が分かる2つの版が、どちらもバージョン要件を満たす場合で比べてみます。 プロジェクトの .cargo/",
       "param": "zenn_rust"
     },
     {
@@ -2678,7 +2790,7 @@
     {
       "creator": "yuuki0206",
       "title": "Agentの思考量に応じてキーボードが\"カチャカチャ\" 鳴るアプリを使った",
-      "link": "https://zenn.dev/yumemi_inc/articles/72eb6c94e58e6b",
+      "link": "https://zenn.dev/yuuki0206/articles/72eb6c94e58e6b",
       "pubDate": "2026-10-22T12:35:04.000Z",
       "contentSnippet": "Claude Code に仕事を投げたあと、ターミナルの Thinking... をぼーっと眺めている時間、ありませんか。\n自分はかなりあります。で、ある日思いました。\n「これ、横で誰かがタイピングしてる音がしたら、ちょっと楽しくない？」\n",
       "param": "zenn_rust"
@@ -2686,17 +2798,9 @@
     {
       "creator": "yuuki0206",
       "title": "Agentの思考量に応じてキーボードが\"カチャカチャ\" 鳴るアプリを使った",
-      "link": "https://zenn.dev/yuuki0206/articles/72eb6c94e58e6b",
+      "link": "https://zenn.dev/yumemi_inc/articles/72eb6c94e58e6b",
       "pubDate": "2026-10-22T12:35:04.000Z",
       "contentSnippet": "Claude Code に仕事を投げたあと、ターミナルの Thinking... をぼーっと眺めている時間、ありませんか。\n自分はかなりあります。で、ある日思いました。\n「これ、横で誰かがタイピングしてる音がしたら、ちょっと楽しくない？」\n",
-      "param": "zenn_rust"
-    },
-    {
-      "creator": "ar1",
-      "title": "「戻せる削除」と「戻せない削除」をどう扱うか。sasurahime の Cleaner trait と --yes の設計",
-      "link": "https://zenn.dev/ar1/articles/sasurahime-v030-internals",
-      "pubDate": "2026-10-22T11:07:02.000Z",
-      "contentSnippet": "ファイルを消す CLI は、機能の追加より「消さない仕組み」の設計が難しいです。sasurahime は macOS の開発キャッシュを消すツールで、対象は 51、テストは 752 件あります。この記事では、削除の契約、--yes の範囲を",
       "param": "zenn_rust"
     },
     {
@@ -2705,6 +2809,14 @@
       "link": "https://zenn.dev/ar1/articles/sasurahime-v030-story",
       "pubDate": "2026-10-22T11:07:02.000Z",
       "contentSnippet": "macOS の「システムデータ」が 135 GB ありました。ストレージ画面にはそう表示されますが、中身は見えません。Apple はシステムデータを明確に定義していません。キャッシュ、ログ、アプリの補助ファイル、仮想マシンのディスクイメージ",
+      "param": "zenn_rust"
+    },
+    {
+      "creator": "ar1",
+      "title": "「戻せる削除」と「戻せない削除」をどう扱うか。sasurahime の Cleaner trait と --yes の設計",
+      "link": "https://zenn.dev/ar1/articles/sasurahime-v030-internals",
+      "pubDate": "2026-10-22T11:07:02.000Z",
+      "contentSnippet": "ファイルを消す CLI は、機能の追加より「消さない仕組み」の設計が難しいです。sasurahime は macOS の開発キャッシュを消すツールで、対象は 51、テストは 752 件あります。この記事では、削除の契約、--yes の範囲を",
       "param": "zenn_rust"
     },
     {
@@ -5421,18 +5533,18 @@
     },
     {
       "creator": "ohtani",
-      "title": "Test Driven Development for Embedded Rust 3",
-      "link": "https://zenn.dev/tk23ohtani/articles/embedded_tdd_rust_3",
-      "pubDate": "2026-08-01T03:23:46.000Z",
-      "contentSnippet": "テスト駆動開発による組み込みRustプログラミング 3\nこの章では FakeLed を実 GPIO に置き換え、\nLedDriver -> PD12 -> PB1 の電気的経路をテストで確認します。\nサンプルコードは こちら に。\n\n 到達",
-      "param": "zenn_rust"
-    },
-    {
-      "creator": "ohtani",
       "title": "Test Driven Development for Embedded Rust 2",
       "link": "https://zenn.dev/tk23ohtani/articles/embedded_tdd_rust_2",
       "pubDate": "2026-08-01T03:23:46.000Z",
       "contentSnippet": "テスト駆動開発による組み込みRustプログラミング 2\nこの章では、logic で作った同じ要求を STM32 上で再実行します。\nまだ実 LED は触らず、FakeLed + Cell<bool> のままターゲット実行します。\nサンプルコ",
+      "param": "zenn_rust"
+    },
+    {
+      "creator": "ohtani",
+      "title": "Test Driven Development for Embedded Rust 3",
+      "link": "https://zenn.dev/tk23ohtani/articles/embedded_tdd_rust_3",
+      "pubDate": "2026-08-01T03:23:46.000Z",
+      "contentSnippet": "テスト駆動開発による組み込みRustプログラミング 3\nこの章では FakeLed を実 GPIO に置き換え、\nLedDriver -> PD12 -> PB1 の電気的経路をテストで確認します。\nサンプルコードは こちら に。\n\n 到達",
       "param": "zenn_rust"
     },
     {
@@ -6109,18 +6221,18 @@
     },
     {
       "creator": "wurly",
-      "title": "ESP32でWASMアプリを動かす (1) 構想と調査・計画",
-      "link": "https://zenn.dev/wurly/articles/dede7d02e0329f",
-      "pubDate": "2026-07-11T23:55:34.000Z",
-      "contentSnippet": "この連載が最終的に到達した状態を、実機で動かしている動画です。\nhttps://youtu.be/UdiFrxvP_qg\n\n この連載について\n!\n本連載は、PoC（調査・実装・実機検証・計測）も記事の執筆も、ほぼすべて AI（Claude",
-      "param": "zenn_rust"
-    },
-    {
-      "creator": "wurly",
       "title": "ESP32でWASMアプリを動かす (5) 実機で計測する",
       "link": "https://zenn.dev/wurly/articles/e2547c3b6fbcc7",
       "pubDate": "2026-07-11T23:55:34.000Z",
       "contentSnippet": "はじめに\n連載「ESP32でWASMアプリを動かす」の第 5 回、Phase 4 です。ここまでで「同一の .wasm が実機と Linux で動く」ところまで来ました。今回は PoC 完了条件の残り半分、実機での定量計測です。\n!\n本連載",
+      "param": "zenn_rust"
+    },
+    {
+      "creator": "wurly",
+      "title": "ESP32でWASMアプリを動かす (1) 構想と調査・計画",
+      "link": "https://zenn.dev/wurly/articles/dede7d02e0329f",
+      "pubDate": "2026-07-11T23:55:34.000Z",
+      "contentSnippet": "この連載が最終的に到達した状態を、実機で動かしている動画です。\nhttps://youtu.be/UdiFrxvP_qg\n\n この連載について\n!\n本連載は、PoC（調査・実装・実機検証・計測）も記事の執筆も、ほぼすべて AI（Claude",
       "param": "zenn_rust"
     },
     {
@@ -6357,18 +6469,18 @@
     },
     {
       "creator": "nakahide",
-      "title": "NDPC-Iの学習記録",
-      "link": "https://zenn.dev/nakst_hide/articles/explanation-atcoder-ndpc-i",
-      "pubDate": "2026-07-04T12:00:08.000Z",
-      "contentSnippet": "問題のリンク\n\n\n 問題概要\n長さ N の数列の要素を並び替えて、1列に並べる。\nこのとき、左からの最大値更新回数（prefix max）が L 回、右からの最大値更新回数（suffix max）が R 回となる並べ方の総数を9982443",
-      "param": "zenn_rust"
-    },
-    {
-      "creator": "nakahide",
       "title": "NDPC-Hの学習記録",
       "link": "https://zenn.dev/nakst_hide/articles/explanation-atcoder-ndpc-h",
       "pubDate": "2026-07-04T12:00:08.000Z",
       "contentSnippet": "問題のリンク\n\n\n 問題概要\nN \\times N のグリッドの左上 (1,1) から右下 (N,N) まで、右または下への移動を繰り返してコインを拾いながら進みます。\n「手持ちのコインがちょうど x 枚である状態で、そのマスに滞在する可能",
+      "param": "zenn_rust"
+    },
+    {
+      "creator": "nakahide",
+      "title": "NDPC-Iの学習記録",
+      "link": "https://zenn.dev/nakst_hide/articles/explanation-atcoder-ndpc-i",
+      "pubDate": "2026-07-04T12:00:08.000Z",
+      "contentSnippet": "問題のリンク\n\n\n 問題概要\n長さ N の数列の要素を並び替えて、1列に並べる。\nこのとき、左からの最大値更新回数（prefix max）が L 回、右からの最大値更新回数（suffix max）が R 回となる並べ方の総数を9982443",
       "param": "zenn_rust"
     },
     {
@@ -6429,18 +6541,18 @@
     },
     {
       "creator": "tomohisa",
-      "title": "イベントソーシングとWasmは相性がいい: SekibanWasmRuntimeが目指す多言語ES+CQRS",
-      "link": "https://zenn.dev/jtechjapan_pub/articles/sekiban-wasm-runtime-concept",
-      "pubDate": "2026-07-02T00:02:18.000Z",
-      "contentSnippet": "株式会社ジェイテックジャパン CTOの高丘 @tomohisaです。\nSekiban という、C# のイベントソーシング / CQRS フレームワークを作っています。\nhttps://github.com/J-Tech-Japan/Seki",
-      "param": "zenn_rust"
-    },
-    {
-      "creator": "tomohisa",
       "title": "Wasm でイベントソーシングを動かす: C# と Rust のドメインコードで試す",
       "link": "https://zenn.dev/jtechjapan_pub/articles/sekiban-wasm-runtime-public-container",
       "pubDate": "2026-07-02T00:02:18.000Z",
       "contentSnippet": "株式会社ジェイテックジャパン CTOの高丘 @tomohisaです。\nこの記事では、SekibanWasmRuntime を公開済みの package と public container で動かす流れを確認します。ランタイム本体は C# ",
+      "param": "zenn_rust"
+    },
+    {
+      "creator": "tomohisa",
+      "title": "イベントソーシングとWasmは相性がいい: SekibanWasmRuntimeが目指す多言語ES+CQRS",
+      "link": "https://zenn.dev/jtechjapan_pub/articles/sekiban-wasm-runtime-concept",
+      "pubDate": "2026-07-02T00:02:18.000Z",
+      "contentSnippet": "株式会社ジェイテックジャパン CTOの高丘 @tomohisaです。\nSekiban という、C# のイベントソーシング / CQRS フレームワークを作っています。\nhttps://github.com/J-Tech-Japan/Seki",
       "param": "zenn_rust"
     },
     {
@@ -6645,18 +6757,18 @@
     },
     {
       "creator": "nakahide",
-      "title": "Next DP Contest（NDPC）の学習記録",
-      "link": "https://zenn.dev/nakst_hide/articles/explanation-atcoder-ndpc-top",
-      "pubDate": "2026-06-26T12:00:05.000Z",
-      "contentSnippet": "この記事について\nNext DP Contestで筆者が解いた問題(A～Iの9問)について、解法を自分なりに整理した学習記録です。\n後から読み返したときに解法を再構成できるよう、完成したコードだけでなく、DPの状態や遷移、解法のポイントを整",
-      "param": "zenn_rust"
-    },
-    {
-      "creator": "nakahide",
       "title": "NDPC-Dの学習記録",
       "link": "https://zenn.dev/nakst_hide/articles/explanation-atcoder-ndpc-d",
       "pubDate": "2026-06-26T12:00:05.000Z",
       "contentSnippet": "問題のリンク\n\n\n 問題概要\nある国では、1円紙幣, 10円紙幣, 100円紙幣, ...と10倍ごとに紙幣が流通している。\nN 円の支払いを行う時、「支払う紙幣の枚数」と「お釣りとしてもらう紙幣の枚数」の合計枚数を最小化する問題。\n\n 重",
+      "param": "zenn_rust"
+    },
+    {
+      "creator": "nakahide",
+      "title": "Next DP Contest（NDPC）の学習記録",
+      "link": "https://zenn.dev/nakst_hide/articles/explanation-atcoder-ndpc-top",
+      "pubDate": "2026-06-26T12:00:05.000Z",
+      "contentSnippet": "この記事について\nNext DP Contestで筆者が解いた問題(A～Iの9問)について、解法を自分なりに整理した学習記録です。\n後から読み返したときに解法を再構成できるよう、完成したコードだけでなく、DPの状態や遷移、解法のポイントを整",
       "param": "zenn_rust"
     },
     {

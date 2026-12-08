@@ -4,6 +4,110 @@
   "description": "現在Zennでトレンドとなっている投稿のRSSフィードです",
   "items": [
     {
+      "creator": "隅田 敦",
+      "title": "ハーネスエンジニアリングの定義を知っておこう",
+      "link": "https://zenn.dev/finatext/articles/a6d0bed1c06f90",
+      "pubDate": "2026-12-07T12:27:56.000Z",
+      "contentSnippet": "ナウキャストCTOの隅田です。 先日、ハーネスエンジニアリングについて記事を書きました。 ありがたいことに、たくさんの反響をいただきました。発信に力を入れる理由がしっかり出来そうです！ ところで、記事への様々な反応を見て、プロンプトだけでは",
+      "param": "zenn"
+    },
+    {
+      "creator": "KeioCF",
+      "title": "Cloudflare Gateway + Workers：欲しい機能を「自分で書ける」セキュア Web ゲートウェイ（SWG）",
+      "link": "https://zenn.dev/oymk/articles/689cb2a60f2a92",
+      "pubDate": "2026-12-07T07:00:05.000Z",
+      "contentSnippet": "2026 年 10 月に Cloudflare が A fully programmable secure web gateway を発表しました。 Cloudflare Gateway（セキュア Web ゲートウェイ：SWG：HTTP フ",
+      "param": "zenn"
+    },
+    {
+      "creator": "ぷーじ",
+      "title": "TanStack Oracles を導入して、仕様を法則で守るテストを始めました",
+      "link": "https://zenn.dev/dress_code/articles/113cf87a4b76e6",
+      "pubDate": "2026-12-07T06:00:05.000Z",
+      "contentSnippet": "こんにちは。ぷーじ（@yug1224）です。 判定ロジックのテスト、例を並べる形で書いていませんか？ 私たちのチームもそうでした。書いた組み合わせは確かめられますが、書かれていない組み合わせや、どのテストも見ていない分岐は、テストを書いた人",
+      "param": "zenn"
+    },
+    {
+      "creator": "えび",
+      "title": "「コミュニティに間借りしている」ことを忘れない。カンファレンス協賛で大切にしていること",
+      "link": "https://zenn.dev/wn_engineering/articles/6209a82321294f",
+      "pubDate": "2026-12-07T04:00:05.000Z",
+      "contentSnippet": "この記事は「ウェルスナビ アドベントカレンダー2026」の記事です こんにちは、ウェルスナビで技術広報をしている安田です。 カンファレンス協賛に関わったことがある人なら共感できると思いますが、一口に協賛といっても、企画、デザイン、ノベルティ",
+      "param": "zenn"
+    },
+    {
+      "creator": "tmknom",
+      "title": "GitHub AppのSingle fileパーミッションが地味に便利な件",
+      "link": "https://zenn.dev/tmknom/articles/github-single-file-permission",
+      "pubDate": "2026-12-07T02:47:00.000Z",
+      "contentSnippet": "GitHub Actionsを使っていると、別リポジトリのファイルを読み書きしたいことがあります。こういったクロスリポジトリアクセスでは、基本的にGitHub App Tokenを使います。 筆者自身はこれまで、別リポジトリのファイルアクセ",
+      "param": "zenn"
+    },
+    {
+      "creator": "さっちゃん",
+      "title": "A2UI × AG-UI で「エージェントが画面を返す」をモックで組み立ててみた",
+      "link": "https://zenn.dev/aishift/articles/8a72fe2b666ab8",
+      "pubDate": "2026-12-07T02:15:36.000Z",
+      "contentSnippet": "この記事は AI Shift Advent Calendar 2026 の 7 日目の記事です。 こんにちは☀️ 株式会社AI Shiftでフロントエンドエンジニアをしているさっちゃんです！（X：おさわ / 吉岡 爽） 本記事では、A2UI",
+      "param": "zenn"
+    },
+    {
+      "creator": "kazu",
+      "title": "445KBの自作AIで、日本語も英語もなぞり入力できるようにした話 — データゼロからAndroidキーボードに載せるまで",
+      "link": "https://zenn.dev/4g/articles/e68a37bc57bffc",
+      "pubDate": "2026-12-07T01:46:56.000Z",
+      "contentSnippet": "個人開発している Android 向けの日本語キーボードアプリ（IME）Sumire（JapaneseKeyboard） の v1.7.175 で、日本語ローマ字と英語の両方で使えるなぞり入力（グライド入力）をリリースしました。 iOS 1",
+      "param": "zenn"
+    },
+    {
+      "creator": "げんえい",
+      "title": "もっと暇になろう。そして実験をしよう。",
+      "link": "https://zenn.dev/gennei/articles/c930a338308701",
+      "pubDate": "2026-12-07T01:09:25.000Z",
+      "contentSnippet": "この記事は株式会社カオナビ Advent Calendar 2026 6日目の記事です。 AIで仕事が進むようになりました。うれしくて、もっと成果を出そうと、ひとつ終わると次の仕事を探していた。でも、これではずっと忙しい。学ぶ時間もない。 ",
+      "param": "zenn"
+    },
+    {
+      "creator": "akagawa",
+      "title": "ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか",
+      "link": "https://zenn.dev/dalab/articles/574b7fd4c42313",
+      "pubDate": "2026-12-07T00:00:08.000Z",
+      "contentSnippet": "データアナリティクスラボ株式会社 データソリューション事業部の赤川です。 LLMのオープンウェイトモデルは、この1年で次々に新しくなり、公開のたびに性能の向上が伝えられてきました。しかし、高性能な計算機を前提とした大きなモデルも多いため、手",
+      "param": "zenn"
+    },
+    {
+      "creator": "poly_soft",
+      "title": "GoのドメインモデルをRustに変換してLeanで形式検証してみました",
+      "link": "https://zenn.dev/polysoft/articles/7ae6a5f8386fcc",
+      "pubDate": "2026-12-06T23:00:06.000Z",
+      "contentSnippet": "こんにちは。雑食系エンジニアの勝又です。 今回は、私が個人で色々と試しているリポジトリで取り組んでみた「スペック駆動開発」と「Leanによる形式検証」の組み合わせについて、全体の流れを簡単にご紹介させていただきます。 スペック駆動開発は、A",
+      "param": "zenn"
+    },
+    {
+      "creator": "豆太郎",
+      "title": "スマホで操作できる赤外線リモコンを作ってみた",
+      "link": "https://zenn.dev/mametarox/articles/16e6e18c617752",
+      "pubDate": "2026-12-06T22:00:06.000Z",
+      "contentSnippet": "この記事は GENDA Advent Calendar 2026 シリーズ4 Day 7 の記事です。 こんにちは、GENDA の豆太郎です。 友人がスマートリモコンを持っていて、便利だという話をよく聞いていました。 外出先から家の家電を操",
+      "param": "zenn"
+    },
+    {
+      "creator": "テザー",
+      "title": "Google Cloud で作るソフトウェアファクトリー #1：エージェントの実行基盤構築編",
+      "link": "https://zenn.dev/google_cloud_jp/articles/software-factory-gke-01",
+      "pubDate": "2026-12-06T16:13:16.000Z",
+      "contentSnippet": "この記事は Google Cloud Japan Advent Calendar 2026 の 6 日目の記事で、「Google Cloud で作るソフトウェアファクトリー」シリーズの第 1 回です。製品の提供状況や数値は、2026 年 1",
+      "param": "zenn"
+    },
+    {
+      "creator": "越川 祐@NTTDATA",
+      "title": "「パッチが出てから守る」では遅い。AI時代のセキュリティ設計を考える",
+      "link": "https://zenn.dev/nttdata_tech/articles/4df5c4e7577f64",
+      "pubDate": "2026-12-06T15:00:07.000Z",
+      "contentSnippet": "生成AIによって、ソフトウェア開発は大きく変わり始めています。 コード生成だけでなく、設計、テスト、レビュー、障害解析など、SDLC（Software Development Life Cycle）の多くの工程でAIが利用されるようになりま",
+      "param": "zenn"
+    },
+    {
       "creator": "Miwa",
       "title": "履歴学習を実現するニューラルかな漢字変換モデル「nagamochi-v1」",
       "link": "https://zenn.dev/azookey/articles/1f566c7167b6e4",
@@ -12,19 +116,19 @@
       "param": "zenn"
     },
     {
-      "creator": "em_portero",
-      "title": "各社 ontology プロダクトの思想を比較する",
-      "link": "https://zenn.dev/aishift/articles/22a98ea5311bed",
-      "pubDate": "2026-12-06T00:00:07.000Z",
-      "contentSnippet": "この記事は AI Shift Advent Calendar 2026 の 6 日目の記事です🎄 こんにちは。AIチームの村田 ( @em_portero ) です。 LLM の性能が向上し続ける近年 \"何を彼らに入力するか\" という問い",
-      "param": "zenn"
-    },
-    {
       "creator": "takumi",
       "title": "Google Apps Scriptをローカルで開発する",
       "link": "https://zenn.dev/bita/articles/a78c1aac88a69b",
       "pubDate": "2026-12-06T00:00:07.000Z",
       "contentSnippet": "🎅 本記事はbitA Tech Blog Advent Calendar 2026 6日目の記事です。 弊社ではGoogle Workspaceを導入しており、私はGoogle Apps Script（以下、Apps Script）を使っ",
+      "param": "zenn"
+    },
+    {
+      "creator": "em_portero",
+      "title": "各社 ontology プロダクトの思想を比較する",
+      "link": "https://zenn.dev/aishift/articles/22a98ea5311bed",
+      "pubDate": "2026-12-06T00:00:07.000Z",
+      "contentSnippet": "この記事は AI Shift Advent Calendar 2026 の 6 日目の記事です🎄 こんにちは。AIチームの村田 ( @em_portero ) です。 LLM の性能が向上し続ける近年 \"何を彼らに入力するか\" という問い",
       "param": "zenn"
     },
     {
@@ -446,7 +550,7 @@
     {
       "creator": "tsuemura",
       "title": "AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について",
-      "link": "https://zenn.dev/tsuemura/articles/81194bee65de6a",
+      "link": "https://zenn.dev/ubie_dev/articles/81194bee65de6a",
       "pubDate": "2026-11-30T23:04:15.000Z",
       "contentSnippet": "この記事は e2e Advent Calendar の1日目です。 こんにちは！みんなテストしてますか！ AIコーディングエージェントの登場で「そろそろもうエンジニアいらないんじゃないの」となってたのもつかの間、ここ最近はどんどん「AIが出",
       "param": "zenn"
@@ -454,7 +558,7 @@
     {
       "creator": "tsuemura",
       "title": "AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について",
-      "link": "https://zenn.dev/ubie_dev/articles/81194bee65de6a",
+      "link": "https://zenn.dev/tsuemura/articles/81194bee65de6a",
       "pubDate": "2026-11-30T23:04:15.000Z",
       "contentSnippet": "この記事は e2e Advent Calendar の1日目です。 こんにちは！みんなテストしてますか！ AIコーディングエージェントの登場で「そろそろもうエンジニアいらないんじゃないの」となってたのもつかの間、ここ最近はどんどん「AIが出",
       "param": "zenn"
@@ -1100,19 +1204,19 @@
       "param": "zenn"
     },
     {
-      "creator": "akitenkrad",
-      "title": "ゲーム理論×シミュレーション: 囚人のジレンマにおける戦略と Rust による実装",
-      "link": "https://zenn.dev/akitenkrad/articles/1zqjjioamhlyg2",
-      "pubDate": "2026-11-22T23:00:05.000Z",
-      "contentSnippet": "囚人のジレンマ はゲーム理論において «2 人のプレイヤーがそれぞれ協力か裏切りを選び，各自は裏切るほうが得なのに 2 人とも裏切ると 2 人で協力したときよりも損をする» ような戦略形ゲームとして定義されます．\n囚人のジレンマを何度も繰り",
-      "param": "zenn"
-    },
-    {
       "creator": "H.Aso",
       "title": "AIがテストに合わせて実装していない？仕様テストを隠して確かめる",
       "link": "https://zenn.dev/h_aso/articles/isolated-spec-tests-claude-code",
       "pubDate": "2026-11-22T23:00:05.000Z",
       "contentSnippet": "はじめに\n仕様書を作ってAIに実装してもらうと、テストは全部通っているのに、よく見ると本来の意図とは少し違う実装になっていた、ということがあると思います。AIがテストに合わせて答え合わせのように作ってしまうと、そのずれに気づかないまま開発が",
+      "param": "zenn"
+    },
+    {
+      "creator": "akitenkrad",
+      "title": "ゲーム理論×シミュレーション: 囚人のジレンマにおける戦略と Rust による実装",
+      "link": "https://zenn.dev/akitenkrad/articles/1zqjjioamhlyg2",
+      "pubDate": "2026-11-22T23:00:05.000Z",
+      "contentSnippet": "囚人のジレンマ はゲーム理論において «2 人のプレイヤーがそれぞれ協力か裏切りを選び，各自は裏切るほうが得なのに 2 人とも裏切ると 2 人で協力したときよりも損をする» ような戦略形ゲームとして定義されます．\n囚人のジレンマを何度も繰り",
       "param": "zenn"
     },
     {
@@ -1764,19 +1868,19 @@
       "param": "zenn"
     },
     {
-      "creator": "Sae_Eng",
-      "title": "Claude Code に忘れさせたら、トークン使用量が4割減った",
-      "link": "https://zenn.dev/sae_eng/articles/0e9ed7205ebc41",
-      "pubDate": "2026-11-11T23:00:06.000Z",
-      "contentSnippet": "こんにちは、Saeです。\n「さえたエンジニア」へなるために、日々鍛錬に勤しんでます。\n最近、Claude Code の使用頻度が多くなってきてトークン節約したいなーと倹約家の血が騒いだので、シンプルですが compact の設定と、離席中に",
-      "param": "zenn"
-    },
-    {
       "creator": "urugus",
       "title": "AI ファーストな管理画面を、WebMCP もどきで実現したい",
       "link": "https://zenn.dev/tokium_dev/articles/llm-admin-interface",
       "pubDate": "2026-11-11T23:00:06.000Z",
       "contentSnippet": "管理画面って、すぐ肥大化しますよね。\n請求書などの書類のデータ化を行う社内向けシステムを開発している、urugusです。\n\n 管理画面は肥大化しがち\nここでいう管理画面は、お客様が使う画面ではなく、社内のメンバーが運用のために使う画面のこと",
+      "param": "zenn"
+    },
+    {
+      "creator": "Sae_Eng",
+      "title": "Claude Code に忘れさせたら、トークン使用量が4割減った",
+      "link": "https://zenn.dev/sae_eng/articles/0e9ed7205ebc41",
+      "pubDate": "2026-11-11T23:00:06.000Z",
+      "contentSnippet": "こんにちは、Saeです。\n「さえたエンジニア」へなるために、日々鍛錬に勤しんでます。\n最近、Claude Code の使用頻度が多くなってきてトークン節約したいなーと倹約家の血が騒いだので、シンプルですが compact の設定と、離席中に",
       "param": "zenn"
     },
     {
@@ -2852,19 +2956,19 @@
       "param": "zenn"
     },
     {
-      "creator": "なお",
-      "title": "Claude Codeで半年分のレビュー指摘を分類してみた",
-      "link": "https://zenn.dev/port_inc/articles/a4bc3b39f44459",
-      "pubDate": "2026-10-28T01:00:06.000Z",
-      "contentSnippet": "はじめに\n新卒でエンジニアとして入社し、実務に入ってからレビューの指摘で手戻りが多く発生することに悩んでいました。\n一度受けた指摘は、今後のタスクで踏まないように気をつけることができます。しかし、実務に入ったばかりの段階では、自分が受けた指",
-      "param": "zenn"
-    },
-    {
       "creator": "koyu5000",
       "title": "【Rails】焼きなまし法で会議室予約アプリに空き時間最適化機能を実装してみた",
       "link": "https://zenn.dev/port_inc/articles/eaf460ff291c97",
       "pubDate": "2026-10-28T01:00:06.000Z",
       "contentSnippet": "はじめに\nこんにちは。エンジニアのkoyu5000です。\n研修で、社内向けの会議室予約アプリを Rails で作りました。フロアマップ上の部屋をクリックして予約でき、予約がキャンセルされると空きを待っている人に通知が届く、というアプリです。",
+      "param": "zenn"
+    },
+    {
+      "creator": "なお",
+      "title": "Claude Codeで半年分のレビュー指摘を分類してみた",
+      "link": "https://zenn.dev/port_inc/articles/a4bc3b39f44459",
+      "pubDate": "2026-10-28T01:00:06.000Z",
+      "contentSnippet": "はじめに\n新卒でエンジニアとして入社し、実務に入ってからレビューの指摘で手戻りが多く発生することに悩んでいました。\n一度受けた指摘は、今後のタスクで踏まないように気をつけることができます。しかし、実務に入ったばかりの段階では、自分が受けた指",
       "param": "zenn"
     },
     {
@@ -5526,7 +5630,7 @@
     {
       "creator": "Aki 🚀 Product Engineer @ PeopleX",
       "title": "Claude Opus 5.5によるピクセルアニメーション生成の検証",
-      "link": "https://zenn.dev/aki1990/articles/1bc5c181ad19f0",
+      "link": "https://zenn.dev/peoplex_blog/articles/1bc5c181ad19f0",
       "pubDate": "2026-09-23T07:20:05.000Z",
       "contentSnippet": "はじめに\nClaude Opus 5.5が公開されたので、まずは何か作ってもらい、どんなことができるのか検証してみました。「お手並み拝見」という気持ちで選んだのが、ピクセルアニメーションの生成です。\n題材は、別のClaudeと相談しながら「",
       "param": "zenn"
@@ -5534,7 +5638,7 @@
     {
       "creator": "Aki 🚀 Product Engineer @ PeopleX",
       "title": "Claude Opus 5.5によるピクセルアニメーション生成の検証",
-      "link": "https://zenn.dev/peoplex_blog/articles/1bc5c181ad19f0",
+      "link": "https://zenn.dev/aki1990/articles/1bc5c181ad19f0",
       "pubDate": "2026-09-23T07:20:05.000Z",
       "contentSnippet": "はじめに\nClaude Opus 5.5が公開されたので、まずは何か作ってもらい、どんなことができるのか検証してみました。「お手並み拝見」という気持ちで選んだのが、ピクセルアニメーションの生成です。\n題材は、別のClaudeと相談しながら「",
       "param": "zenn"
@@ -6462,7 +6566,7 @@
     {
       "creator": "山田 哲也 / Tetsuya Yamada",
       "title": "React 19移行で学んだpnpmの依存関係解決の仕組み",
-      "link": "https://zenn.dev/yamatechi/articles/vite-monorepo-react-dedupe",
+      "link": "https://zenn.dev/dress_code/articles/vite-monorepo-react-dedupe",
       "pubDate": "2026-09-08T03:00:05.000Z",
       "contentSnippet": "こんにちは、Dress Code でプロダクトエンジニアをしているてちです！\n少し前にアプリケーションで利用しているReactについて、React18からReact19への移行を行いました。\n今回は移行で遭遇した不具合について、調査をしてい",
       "param": "zenn"
@@ -6470,7 +6574,7 @@
     {
       "creator": "山田 哲也 / Tetsuya Yamada",
       "title": "React 19移行で学んだpnpmの依存関係解決の仕組み",
-      "link": "https://zenn.dev/dress_code/articles/vite-monorepo-react-dedupe",
+      "link": "https://zenn.dev/yamatechi/articles/vite-monorepo-react-dedupe",
       "pubDate": "2026-09-08T03:00:05.000Z",
       "contentSnippet": "こんにちは、Dress Code でプロダクトエンジニアをしているてちです！\n少し前にアプリケーションで利用しているReactについて、React18からReact19への移行を行いました。\n今回は移行で遭遇した不具合について、調査をしてい",
       "param": "zenn"
@@ -6606,7 +6710,7 @@
     {
       "creator": "issei_y",
       "title": "ルービックキューブを一撃で解く専用LLMを作った",
-      "link": "https://zenn.dev/turing_motors/articles/4178a603322b8e",
+      "link": "https://zenn.dev/issei_y/articles/4178a603322b8e",
       "pubDate": "2026-09-06T10:48:04.000Z",
       "contentSnippet": "CUBE ZERO — ルービックキューブを一撃で解く専用LLMをゼロから育てた\n\n\n 1. なぜ作った？\n事前知識ゼロから育ち、ルービックキューブを一撃で解くLLMがあったら、かっこいいですよね。ということで、CEOの夏休みの自由研究とし",
       "param": "zenn"
@@ -6614,7 +6718,7 @@
     {
       "creator": "issei_y",
       "title": "ルービックキューブを一撃で解く専用LLMを作った",
-      "link": "https://zenn.dev/issei_y/articles/4178a603322b8e",
+      "link": "https://zenn.dev/turing_motors/articles/4178a603322b8e",
       "pubDate": "2026-09-06T10:48:04.000Z",
       "contentSnippet": "CUBE ZERO — ルービックキューブを一撃で解く専用LLMをゼロから育てた\n\n\n 1. なぜ作った？\n事前知識ゼロから育ち、ルービックキューブを一撃で解くLLMがあったら、かっこいいですよね。ということで、CEOの夏休みの自由研究とし",
       "param": "zenn"
@@ -6740,19 +6844,19 @@
       "param": "zenn"
     },
     {
-      "creator": "wellPicker",
-      "title": "ルールではなくskillに指示を書くことで、Claudeのコメントを減らせた",
-      "link": "https://zenn.dev/uzu_tech/articles/58a84a9346b910",
-      "pubDate": "2026-09-03T03:00:07.000Z",
-      "contentSnippet": "はじめに\n株式会社Sally 所属エンジニアの @wellPicker です。\n弊社では、スマホやパソコンでマダミスを遊べるアプリであるウズや、マダミス情報・予約管理サイトマダミス.jp、マダミス開発ツールウズスタジオを開発しています。\nマ",
-      "param": "zenn"
-    },
-    {
       "creator": "toshiki.cho",
       "title": "プッシュ通知を「無理やり許可させない」ために、表現も実装も選び直した話",
       "link": "https://zenn.dev/wn_engineering/articles/4f914e97053eac",
       "pubDate": "2026-09-03T03:00:07.000Z",
       "contentSnippet": "この記事はウェルスナビ 2026年9月テックブログ企画 「【UI/UX特集】画面の向こうのユーザーのためにできること」の特集記事です。\n\n\n はじめに\nこんにちは、iOSエンジニアの長です。\nウェルスナビアプリでは今年、お客様に対しプッシュ",
+      "param": "zenn"
+    },
+    {
+      "creator": "wellPicker",
+      "title": "ルールではなくskillに指示を書くことで、Claudeのコメントを減らせた",
+      "link": "https://zenn.dev/uzu_tech/articles/58a84a9346b910",
+      "pubDate": "2026-09-03T03:00:07.000Z",
+      "contentSnippet": "はじめに\n株式会社Sally 所属エンジニアの @wellPicker です。\n弊社では、スマホやパソコンでマダミスを遊べるアプリであるウズや、マダミス情報・予約管理サイトマダミス.jp、マダミス開発ツールウズスタジオを開発しています。\nマ",
       "param": "zenn"
     },
     {
@@ -7548,19 +7652,19 @@
       "param": "zenn"
     },
     {
-      "creator": "bun913",
-      "title": "QAエンジニアが実践型Webセキュリティ試験『BSCP』に合格するまで",
-      "link": "https://zenn.dev/knowledgework/articles/197309c80efb28",
-      "pubDate": "2026-08-20T03:00:05.000Z",
-      "contentSnippet": "こんにちは。特撮熱が爆上がり中のbun913と申します。\n2026年8月より株式会社ナレッジワークでQAエンジニアとして働き始めました。\n早速ですが、みなさんは「Webセキュリティについて攻撃者目線で実践的に学びたいな」と思ったことはありま",
-      "param": "zenn"
-    },
-    {
       "creator": "ぷーじ",
       "title": "Type-Aware を Stable にし、React Compiler の lint も載せた",
       "link": "https://zenn.dev/dress_code/articles/2b2832d66b883b",
       "pubDate": "2026-08-20T03:00:05.000Z",
       "contentSnippet": "Type-Aware Linting Stable と React Compiler Support を載せた。TypeScript 7 への一本化はこれから。PR の CI の正は tsc のまま\n\n はじめに\nこんにちは。ぷーじ（@yu",
+      "param": "zenn"
+    },
+    {
+      "creator": "bun913",
+      "title": "QAエンジニアが実践型Webセキュリティ試験『BSCP』に合格するまで",
+      "link": "https://zenn.dev/knowledgework/articles/197309c80efb28",
+      "pubDate": "2026-08-20T03:00:05.000Z",
+      "contentSnippet": "こんにちは。特撮熱が爆上がり中のbun913と申します。\n2026年8月より株式会社ナレッジワークでQAエンジニアとして働き始めました。\n早速ですが、みなさんは「Webセキュリティについて攻撃者目線で実践的に学びたいな」と思ったことはありま",
       "param": "zenn"
     },
     {
@@ -7878,7 +7982,7 @@
     {
       "creator": "colum2131",
       "title": "Databricks の Declarative Automation Bundles を用いた機械学習データセット作成基盤の構築",
-      "link": "https://zenn.dev/turing_motors/articles/46b5560dce0e3a",
+      "link": "https://zenn.dev/colum2131/articles/46b5560dce0e3a",
       "pubDate": "2026-08-14T09:00:05.000Z",
       "contentSnippet": "チューリングの MLOps エンジニアの岩政です。\nチューリングでは、センサ入力から車両の将来の行動を一貫して推定する学習ベースのモデルとして End-to-End (E2E) 自動運転 AI を開発しています。E2E 自動運転 AI の学",
       "param": "zenn"
@@ -7886,7 +7990,7 @@
     {
       "creator": "colum2131",
       "title": "Databricks の Declarative Automation Bundles を用いた機械学習データセット作成基盤の構築",
-      "link": "https://zenn.dev/colum2131/articles/46b5560dce0e3a",
+      "link": "https://zenn.dev/turing_motors/articles/46b5560dce0e3a",
       "pubDate": "2026-08-14T09:00:05.000Z",
       "contentSnippet": "チューリングの MLOps エンジニアの岩政です。\nチューリングでは、センサ入力から車両の将来の行動を一貫して推定する学習ベースのモデルとして End-to-End (E2E) 自動運転 AI を開発しています。E2E 自動運転 AI の学",
       "param": "zenn"
@@ -9436,19 +9540,19 @@
       "param": "zenn"
     },
     {
-      "creator": "りんだ",
-      "title": "AI もデータ基盤のユーザーになる時代の、BigQuery コストとの向き合い方",
-      "link": "https://zenn.dev/linda/articles/1f48bad4d84747",
-      "pubDate": "2026-07-16T01:00:09.000Z",
-      "contentSnippet": "本記事は MEDLEY Summer Tech Blog Relay 4 日目 の記事です。\nhttps://developer.medley.jp/entry/2026/07/09/234777/\n\n はじめに\nメドレーでは「AI for",
-      "param": "zenn"
-    },
-    {
       "creator": "chiba_k",
       "title": "Claude Codeのskillをskillでレビューする ― 静的チェック×LLMレビュー×git hooksの3層ゲート",
       "link": "https://zenn.dev/aldagram_tech/articles/c407ae672c9c0e",
       "pubDate": "2026-07-16T01:00:09.000Z",
       "contentSnippet": "こんにちは！アルダグラムでQAエンジニアをしている千葉です。\n私たちのQAチームでは、テスト分析からテスト設計までのQAプロセスをClaude Codeのskill（スキル）として整備し、チームで共同運用しています。\nその中心が、これらのQ",
+      "param": "zenn"
+    },
+    {
+      "creator": "りんだ",
+      "title": "AI もデータ基盤のユーザーになる時代の、BigQuery コストとの向き合い方",
+      "link": "https://zenn.dev/linda/articles/1f48bad4d84747",
+      "pubDate": "2026-07-16T01:00:09.000Z",
+      "contentSnippet": "本記事は MEDLEY Summer Tech Blog Relay 4 日目 の記事です。\nhttps://developer.medley.jp/entry/2026/07/09/234777/\n\n はじめに\nメドレーでは「AI for",
       "param": "zenn"
     },
     {
@@ -9468,19 +9572,19 @@
       "param": "zenn"
     },
     {
-      "creator": "Kyome",
-      "title": "RunCat Neo カスタムメトリクス入門",
-      "link": "https://zenn.dev/kyome/articles/eb4a9f664002ad",
-      "pubDate": "2026-07-15T09:00:13.000Z",
-      "contentSnippet": "はじめに\nRunCat Neo はmacOSのメニューバーでネコが走る常駐アプリです。\nCPU負荷に応じてネコの走る速さが変わるので、直感的にマシンの状態が確認できます。\n\nこのアプリには カスタムメトリクス という機能があります。自分で用",
-      "param": "zenn"
-    },
-    {
       "creator": "ShoppingShark",
       "title": "Claude Codeが化けた。今使っている3つのプラグイン+標準機能の活用法",
       "link": "https://zenn.dev/sonicmoov/articles/8712598f532b18",
       "pubDate": "2026-07-15T09:00:13.000Z",
       "contentSnippet": "はじめに\n株式会社ソニックムーブでフロントエンドエンジニアとして働いているShoppingSharkです。\nソニックムーブに入社して業務でAIを使い始めて3ヶ月ほど経ちました。昨今はループエンジニアリングが話題ですが、個人ではまだそのレイヤ",
+      "param": "zenn"
+    },
+    {
+      "creator": "Kyome",
+      "title": "RunCat Neo カスタムメトリクス入門",
+      "link": "https://zenn.dev/kyome/articles/eb4a9f664002ad",
+      "pubDate": "2026-07-15T09:00:13.000Z",
+      "contentSnippet": "はじめに\nRunCat Neo はmacOSのメニューバーでネコが走る常駐アプリです。\nCPU負荷に応じてネコの走る速さが変わるので、直感的にマシンの状態が確認できます。\n\nこのアプリには カスタムメトリクス という機能があります。自分で用",
       "param": "zenn"
     },
     {
@@ -9588,19 +9692,19 @@
       "param": "zenn"
     },
     {
-      "creator": "Hirotaka",
-      "title": "Agent-as-a-Judgeは本当に必要なのか — 評価にエージェントを使う意味を考える",
-      "link": "https://zenn.dev/takkuhiro/articles/agent-as-a-judge-necessity",
-      "pubDate": "2026-07-13T22:00:16.000Z",
-      "contentSnippet": "はじめに\nLLMの出力を別のLLMに採点させる LLM-as-a-Judge は、いまや評価手法の定番になりました。その進化形として、2024年に Agent-as-a-Judge という概念が提案されています（Zhuge et al., ",
-      "param": "zenn"
-    },
-    {
       "creator": "kou",
       "title": "調査用スキルを作ってみた",
       "link": "https://zenn.dev/tokium_dev/articles/building-a-research-skill",
       "pubDate": "2026-07-13T22:00:16.000Z",
       "contentSnippet": "はじめに\nTOKIUMでSWEとして働いている@lpvnvsbtfです。ソフトウェアエンジニアとして働いていますが、エージェント開発を進めるにあたって、その技術の進歩の速さから論文からも得られる栄養素が不可欠なのではないかと思いこのスキルを",
+      "param": "zenn"
+    },
+    {
+      "creator": "Hirotaka",
+      "title": "Agent-as-a-Judgeは本当に必要なのか — 評価にエージェントを使う意味を考える",
+      "link": "https://zenn.dev/takkuhiro/articles/agent-as-a-judge-necessity",
+      "pubDate": "2026-07-13T22:00:16.000Z",
+      "contentSnippet": "はじめに\nLLMの出力を別のLLMに採点させる LLM-as-a-Judge は、いまや評価手法の定番になりました。その進化形として、2024年に Agent-as-a-Judge という概念が提案されています（Zhuge et al., ",
       "param": "zenn"
     },
     {
@@ -10004,19 +10108,19 @@
       "param": "zenn"
     },
     {
-      "creator": "Inlet_back",
-      "title": "アプリ層から低レイヤーを打ち抜く：WhatsApp GIF脆弱性(CVE-2019-11932)をGemini×Claudeで徹底検証",
-      "link": "https://zenn.dev/inlet_back/articles/2069cb693dd737",
-      "pubDate": "2026-07-08T00:00:07.000Z",
-      "contentSnippet": "!\n🚨 注意事項・免責事項\n\n本記事は、Awakened氏が発見した過去（2019年）の修正済み脆弱性の技術解説です。\nセキュリティの学習と検証のみを目的としており、実際の攻撃を助長・手助けするものではありません。\n\n\n\n\n 1. はじめ",
-      "param": "zenn"
-    },
-    {
       "creator": "riano_",
       "title": "複数のサービスを支える集約データベースの設計と未来",
       "link": "https://zenn.dev/estie/articles/c6ab2270eaab31",
       "pubDate": "2026-07-08T00:00:07.000Z",
       "contentSnippet": "estie（エスティ）では複数のサービスを提供していますが、お客様から預かるデータはサービスごとのデータベースではなく、単一のデータベースに集約して保存することにしています。この記事は、estieがそれを構築するに至った背景に触れながら、そ",
+      "param": "zenn"
+    },
+    {
+      "creator": "Inlet_back",
+      "title": "アプリ層から低レイヤーを打ち抜く：WhatsApp GIF脆弱性(CVE-2019-11932)をGemini×Claudeで徹底検証",
+      "link": "https://zenn.dev/inlet_back/articles/2069cb693dd737",
+      "pubDate": "2026-07-08T00:00:07.000Z",
+      "contentSnippet": "!\n🚨 注意事項・免責事項\n\n本記事は、Awakened氏が発見した過去（2019年）の修正済み脆弱性の技術解説です。\nセキュリティの学習と検証のみを目的としており、実際の攻撃を助長・手助けするものではありません。\n\n\n\n\n 1. はじめ",
       "param": "zenn"
     },
     {
@@ -10476,19 +10580,19 @@
       "param": "zenn"
     },
     {
-      "creator": "10mo8",
-      "title": "モデルは“使い捨て”でいい 〜AI時代のモデルベースドテスト〜",
-      "link": "https://zenn.dev/edash_tech_blog/articles/ea57d16a4a9a97",
-      "pubDate": "2026-07-01T03:00:19.000Z",
-      "contentSnippet": "こんにちは！e-dashでQAエンジニアをしている10mo8です。\nAIエージェントにテスト設計をさせると、同じ仕様書を渡しているのに、出力されるテストスコープやテスト観点が毎回ぶれる——そんな経験はないでしょうか。AIは非決定的なので、あ",
-      "param": "zenn"
-    },
-    {
       "creator": "rajyan",
       "title": "Preview環境でPRごとに専用DBを使えるようにした話",
       "link": "https://zenn.dev/estie/articles/59ec0ae59c3199",
       "pubDate": "2026-07-01T03:00:19.000Z",
       "contentSnippet": "こんにちは、株式会社estie（エスティ）でソフトウェアエンジニアをしている木村です。\n以前、弊社の徳原が Preview環境の実装について紹介する記事 を書きました。PRごとに専用URLが発行され、変更内容を実際に動かして確認できる仕組み",
+      "param": "zenn"
+    },
+    {
+      "creator": "10mo8",
+      "title": "モデルは“使い捨て”でいい 〜AI時代のモデルベースドテスト〜",
+      "link": "https://zenn.dev/edash_tech_blog/articles/ea57d16a4a9a97",
+      "pubDate": "2026-07-01T03:00:19.000Z",
+      "contentSnippet": "こんにちは！e-dashでQAエンジニアをしている10mo8です。\nAIエージェントにテスト設計をさせると、同じ仕様書を渡しているのに、出力されるテストスコープやテスト観点が毎回ぶれる——そんな経験はないでしょうか。AIは非決定的なので、あ",
       "param": "zenn"
     },
     {
@@ -10556,19 +10660,19 @@
       "param": "zenn"
     },
     {
-      "creator": "a.haruki",
-      "title": "リリースのキャッチアップを、Claude Code Skills と Github CLI で自動化した",
-      "link": "https://zenn.dev/aeyesec/articles/fe599775862786",
-      "pubDate": "2026-06-30T23:00:12.000Z",
-      "contentSnippet": "はじめに\nこんにちは。株式会社エーアイセキュリティラボで、SaaS 型 Web アプリケーション脆弱性診断プラットフォーム「AeyeScan」の開発エンジニアをしている有馬です。\nリリース担当として、2 週間に 1 回ほどのリリースで毎回 ",
-      "param": "zenn"
-    },
-    {
       "creator": "hatamasa",
       "title": "優秀な人ばかりなのに、組織が重い ── AI時代に複利で膨らむ『認識負債』の話",
       "link": "https://zenn.dev/canly/articles/0c01a3124b8480",
       "pubDate": "2026-06-30T23:00:12.000Z",
       "contentSnippet": "こんにちは、株式会社カンリーの波多野（@hatamasa1988）です。\n同じ言葉を使っているのに、話が通じない。\n最近、技術負債よりも厄介だと感じている負債の話をします。それが今回書く「認識負債」です。\n私はカンリー店舗集客プロダクトのエ",
+      "param": "zenn"
+    },
+    {
+      "creator": "a.haruki",
+      "title": "リリースのキャッチアップを、Claude Code Skills と Github CLI で自動化した",
+      "link": "https://zenn.dev/aeyesec/articles/fe599775862786",
+      "pubDate": "2026-06-30T23:00:12.000Z",
+      "contentSnippet": "はじめに\nこんにちは。株式会社エーアイセキュリティラボで、SaaS 型 Web アプリケーション脆弱性診断プラットフォーム「AeyeScan」の開発エンジニアをしている有馬です。\nリリース担当として、2 週間に 1 回ほどのリリースで毎回 ",
       "param": "zenn"
     },
     {
@@ -10692,19 +10796,19 @@
       "param": "zenn"
     },
     {
-      "creator": "numoto",
-      "title": "【個人開発】WEBサービスの収益を最大化するために試したこと",
-      "link": "https://zenn.dev/sonicmoov/articles/1d42acb18af2f5",
-      "pubDate": "2026-06-29T23:00:11.000Z",
-      "contentSnippet": "はじめに\n皆さんはWEBサービスの収益化に取り組んだ経験はありますか？サービスを作ること自体も大変ですが、収益化はさらに難しいと感じる方も多いのではないでしょうか。この記事では、私がWEBサービスの収益を最大化するために試したことを書きます",
-      "param": "zenn"
-    },
-    {
       "creator": "Katsuhisa Kitano",
       "title": "OpenTelemetry に reasoning.level 属性を追加しました",
       "link": "https://zenn.dev/studist/articles/opentelemetry-genai-reasoning-level",
       "pubDate": "2026-06-29T23:00:11.000Z",
       "contentSnippet": "!\nこの記事は、 2026年6月のスタディストブログリレー の記事です。\n\n\n はじめに\n最近、私が出した open-telemetry/semantic-conventions-genai に対する gen_ai.request.reas",
+      "param": "zenn"
+    },
+    {
+      "creator": "numoto",
+      "title": "【個人開発】WEBサービスの収益を最大化するために試したこと",
+      "link": "https://zenn.dev/sonicmoov/articles/1d42acb18af2f5",
+      "pubDate": "2026-06-29T23:00:11.000Z",
+      "contentSnippet": "はじめに\n皆さんはWEBサービスの収益化に取り組んだ経験はありますか？サービスを作ること自体も大変ですが、収益化はさらに難しいと感じる方も多いのではないでしょうか。この記事では、私がWEBサービスの収益を最大化するために試したことを書きます",
       "param": "zenn"
     },
     {
@@ -10796,14 +10900,6 @@
       "param": "zenn"
     },
     {
-      "creator": "k-hoshihara",
-      "title": "イベント駆動アーキテクチャ導入の設計判断",
-      "link": "https://zenn.dev/wn_engineering/articles/dc809eed504f90",
-      "pubDate": "2026-06-29T01:00:09.000Z",
-      "contentSnippet": "この記事はウェルスナビ 2026年6月テックブログ企画\n「選択の物語：金融サービスのシステム設計判断をひもとく」の特集記事です。\n\n\n はじめに\nこんにちは、ウェルスナビでバックエンドエンジニアを担当している星原です。\nウェルスナビのバック",
-      "param": "zenn"
-    },
-    {
       "creator": "GameDev Tool Lab",
       "title": "UnityプロジェクトでAIを効率よく使うためのトークン節約術",
       "link": "https://zenn.dev/gamedev_toollab/articles/a7364d37455a50",
@@ -10812,11 +10908,11 @@
       "param": "zenn"
     },
     {
-      "creator": "Atsuki02",
-      "title": "超便利なClaude Designの実践的な活用方法",
-      "link": "https://zenn.dev/branbran/articles/5730c47e1abac9",
-      "pubDate": "2026-06-29T00:30:05.000Z",
-      "contentSnippet": "はじめに\n先日Claudeから登場したデザインプラットフォーム Claude Design を、ここ数週間にわたって一通り使ってみました。本記事では、その中で見つけた実践的な使い方を紹介します。\nこれから Claude Designを使って",
+      "creator": "k-hoshihara",
+      "title": "イベント駆動アーキテクチャ導入の設計判断",
+      "link": "https://zenn.dev/wn_engineering/articles/dc809eed504f90",
+      "pubDate": "2026-06-29T01:00:09.000Z",
+      "contentSnippet": "この記事はウェルスナビ 2026年6月テックブログ企画\n「選択の物語：金融サービスのシステム設計判断をひもとく」の特集記事です。\n\n\n はじめに\nこんにちは、ウェルスナビでバックエンドエンジニアを担当している星原です。\nウェルスナビのバック",
       "param": "zenn"
     },
     {
@@ -10825,6 +10921,14 @@
       "link": "https://zenn.dev/branbran/articles/9a30731236caac",
       "pubDate": "2026-06-29T00:30:05.000Z",
       "contentSnippet": "はじめに\nショートカット、覚えたいのに覚えられない。そんな悩みはありませんか？\n覚えようとしてもなかなか覚えられず、いざ試してみようと思っても、いつの間にかショートカットを使わずに操作しているということがよくあります。かといって、腰を据えて",
+      "param": "zenn"
+    },
+    {
+      "creator": "Atsuki02",
+      "title": "超便利なClaude Designの実践的な活用方法",
+      "link": "https://zenn.dev/branbran/articles/5730c47e1abac9",
+      "pubDate": "2026-06-29T00:30:05.000Z",
+      "contentSnippet": "はじめに\n先日Claudeから登場したデザインプラットフォーム Claude Design を、ここ数週間にわたって一通り使ってみました。本記事では、その中で見つけた実践的な使い方を紹介します。\nこれから Claude Designを使って",
       "param": "zenn"
     },
     {
@@ -11838,7 +11942,7 @@
     {
       "creator": "だいち",
       "title": "AI臭を消すClaude Skillsを作った（stop-ai-slop-jp）",
-      "link": "https://zenn.dev/genshi_ai/articles/88f62861a953c1",
+      "link": "https://zenn.dev/ikora/articles/88f62861a953c1",
       "pubDate": "2026-06-17T01:34:53.000Z",
       "contentSnippet": "はじめに\nどうも、最近はどの技術記事もAI一色で食傷気味の長嶋です。\n前回は比較的ディープなPDF圧縮の話をしましたね。\nhttps://zenn.dev/ikora/articles/b50ca6275eddc9\n今回はずばりAI臭がテー",
       "param": "zenn"
@@ -11846,7 +11950,7 @@
     {
       "creator": "だいち",
       "title": "AI臭を消すClaude Skillsを作った（stop-ai-slop-jp）",
-      "link": "https://zenn.dev/ikora/articles/88f62861a953c1",
+      "link": "https://zenn.dev/genshi_ai/articles/88f62861a953c1",
       "pubDate": "2026-06-17T01:34:53.000Z",
       "contentSnippet": "はじめに\nどうも、最近はどの技術記事もAI一色で食傷気味の長嶋です。\n前回は比較的ディープなPDF圧縮の話をしましたね。\nhttps://zenn.dev/ikora/articles/b50ca6275eddc9\n今回はずばりAI臭がテー",
       "param": "zenn"
