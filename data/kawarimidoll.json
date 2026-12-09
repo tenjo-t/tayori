@@ -4,10 +4,24 @@
   "description": "first of all, kawarimidoll",
   "items": [
     {
+      "title": "バイナリひとつでラジオ局を建てられるTinyIceが良さげかも",
+      "link": "https://kawarimidoll.com/posts/202612091/",
+      "pubDate": "2026-12-09T00:00:00.000Z",
+      "contentSnippet": "音声と映像を簡単に配信できるIcecast互換のストリーミングサーバーTinyIceの紹介です。",
+      "param": "kawarimidoll"
+    },
+    {
       "title": "タブとページしかない約10MBのブラウザSearchが良さげかも",
       "link": "https://kawarimidoll.com/posts/202612081/",
       "pubDate": "2026-12-08T00:00:00.000Z",
       "contentSnippet": "ミニマルな見た目の軽量ブラウザSearchの紹介です。",
+      "param": "kawarimidoll"
+    },
+    {
+      "title": "LICENSEファイルがどのライセンスかを判定するlicenseeが良さげかも",
+      "link": "https://kawarimidoll.com/posts/202612082/",
+      "pubDate": "2026-12-08T00:00:00.000Z",
+      "contentSnippet": "プロジェクトのLICENSEファイルを既知のライセンス本文と照合し、どのライセンスかを判定するlicenseeの紹介です。",
       "param": "kawarimidoll"
     },
     {
