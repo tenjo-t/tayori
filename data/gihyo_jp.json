@@ -3,6 +3,34 @@
   "title": "gihyo.jp",
   "items": [
     {
+      "title": "第5回　エージェントに画面を渡す時代の作法。権限とプロンプトインジェクションと日本の残り",
+      "link": "https://gihyo.jp/article/2026/12/gemini-intelligence-05?utm_source=feed",
+      "pubDate": "2026-12-10T00:16:00.000Z",
+      "contentSnippet": "本連載では、2026年5月に発表され、夏から各種Android端末に搭載されているAI機能群「Gemini Intelligence」について解説します。",
+      "param": "gihyo_jp"
+    },
+    {
+      "title": "12月の月例アップデートで、11月の不具合はどこまで直ったか",
+      "link": "https://gihyo.jp/article/2026/12/android-weekly-topics-261210?utm_source=feed",
+      "pubDate": "2026-12-10T00:15:00.000Z",
+      "contentSnippet": "12月のPixel向け月例アップデートは12月2日に配信が始まりました。11月の大型アップデートと違い機能追加は小さく、先月相次いだ不具合報告への回答が中心ですが、一部は、今回リリースされた安定版ではなくテスト中のベータ版でのリリースに留ま",
+      "param": "gihyo_jp"
+    },
+    {
+      "title": "Google、画像生成モデル「Nano Banana 3」を順次提供 ——1枚の画像を複数レイヤーに分け、個別に編集できる機能を追加",
+      "link": "https://gihyo.jp/article/2026/12/nano-banana-3?utm_source=feed",
+      "pubDate": "2026-12-09T05:32:45.000Z",
+      "contentSnippet": "Googleは2026年12月8日、画像生成・編集モデル「Nano Banana 3」を発表し、Geminiアプリ、Google Flow、Gemini APIなどで順次提供を始めた。たとえばGeminiアプリでは、ポスターから商品だけを切",
+      "param": "gihyo_jp"
+    },
+    {
+      "title": "第938回　Ubuntu 26.10でLLM推論エンジンStrataを使用する",
+      "link": "https://gihyo.jp/admin/serial/01/ubuntu-recipe/0938?utm_source=feed",
+      "pubDate": "2026-12-09T01:28:46.000Z",
+      "contentSnippet": "今回はNVIDIA GeForce RTX 5060 Tiを搭載したPCにUbuntu 26.10をインストールし、あまり速くないPCでもLLM推論エンジンStrataを使用してどのぐらいの速度が出るのかを見ていきます。",
+      "param": "gihyo_jp"
+    },
+    {
       "title": "AIコードレビューツール「Sashiko」がカーネルの重大なバグを50件以上発見、修正パッチを公開",
       "link": "https://gihyo.jp/article/2026/12/daily-linux-261208?utm_source=feed",
       "pubDate": "2026-12-08T07:56:00.000Z",
@@ -6611,17 +6639,17 @@
       "param": "gihyo_jp"
     },
     {
-      "title": "サーフェスは怖くない ～複雑な形のモデリング～",
-      "link": "https://gihyo.jp/article/2025/12/3dp-jungle-15?utm_source=feed",
-      "pubDate": "2025-12-15T23:59:00.000Z",
-      "contentSnippet": "Fusionで3Dモデリングをする際にはソリッドタブにある押し出し、回転、ロフトなどでほとんどの形を作れますが、複雑なカーブ、よじれ・ねじれなどは表現することが困難です。そんなとき使えるのがサーフェスタブ内にあるサーフェスモデリング機能です",
-      "param": "gihyo_jp"
-    },
-    {
       "title": "2026年、日本のソフトウェア開発を変える5つの潮流",
       "link": "https://gihyo.jp/article/2025/12/5-trends-that-transform-software-development-in-japan-2026?utm_source=feed",
       "pubDate": "2025-12-15T23:59:00.000Z",
       "contentSnippet": "AIエージェントについて、今後1年間に起こるだろう、変化を推進する主要因と、日本の組織に対する戦略的影響を、5つの予測として以下に紹介します。",
+      "param": "gihyo_jp"
+    },
+    {
+      "title": "サーフェスは怖くない ～複雑な形のモデリング～",
+      "link": "https://gihyo.jp/article/2025/12/3dp-jungle-15?utm_source=feed",
+      "pubDate": "2025-12-15T23:59:00.000Z",
+      "contentSnippet": "Fusionで3Dモデリングをする際にはソリッドタブにある押し出し、回転、ロフトなどでほとんどの形を作れますが、複雑なカーブ、よじれ・ねじれなどは表現することが困難です。そんなとき使えるのがサーフェスタブ内にあるサーフェスモデリング機能です",
       "param": "gihyo_jp"
     },
     {
@@ -8060,17 +8088,17 @@
       "param": "gihyo_jp"
     },
     {
-      "title": "みてね写真プリントML自動提案の仕組み",
-      "link": "https://gihyo.jp/article/2025/09/mitene-12-printphoto?utm_source=feed",
-      "pubDate": "2025-09-04T00:07:00.000Z",
-      "contentSnippet": "みてね×gihyo.jpスペシャル企画。12回目はML自動提案による写真プリントの仕組みについて解説します。",
-      "param": "gihyo_jp"
-    },
-    {
       "title": "自由か、それとも安全か。Androidで開発者認定を導入",
       "link": "https://gihyo.jp/article/2025/09/android-weekly-topics-250904?utm_source=feed",
       "pubDate": "2025-09-04T00:07:00.000Z",
       "contentSnippet": "8月26日、GoogleはAndroid Developer BlogでPlayストア外からアプリをインストールする「サイドロード」の安全性を高めるために、開発者認証制度（Developer Verification）を導入する計画を発表し",
+      "param": "gihyo_jp"
+    },
+    {
+      "title": "みてね写真プリントML自動提案の仕組み",
+      "link": "https://gihyo.jp/article/2025/09/mitene-12-printphoto?utm_source=feed",
+      "pubDate": "2025-09-04T00:07:00.000Z",
+      "contentSnippet": "みてね×gihyo.jpスペシャル企画。12回目はML自動提案による写真プリントの仕組みについて解説します。",
       "param": "gihyo_jp"
     },
     {
@@ -8431,17 +8459,17 @@
       "param": "gihyo_jp"
     },
     {
-      "title": "Android XRとGeminiの組み合わせで起こる化学変化とは",
-      "link": "https://gihyo.jp/article/2025/08/android-weekly-topics-250807?utm_source=feed",
-      "pubDate": "2025-08-07T00:00:00.000Z",
-      "contentSnippet": "Android XRは、Project Moohanの名前で呼ばれており、Samsungがデバイスを開発中で、2025年内（Q3からQ4）には発売されるとされています。",
-      "param": "gihyo_jp"
-    },
-    {
       "title": "コンテクストから始まるプレイドのAI技術戦略――AIを最大活用するための技術とエンジニアチーム",
       "link": "https://gihyo.jp/article/2025/08/plaid-ai?utm_source=feed",
       "pubDate": "2025-08-07T00:00:00.000Z",
       "contentSnippet": "「データによって人の価値を最大化する」をミッションに掲げるプレイドは、企業への支援を通じて、そこで生成・解析されるデータを生活者一人ひとりの体験価値に還元していくことを目指し、データと技術を最大限活用したプロダクトやソリューションを日々開発",
+      "param": "gihyo_jp"
+    },
+    {
+      "title": "Android XRとGeminiの組み合わせで起こる化学変化とは",
+      "link": "https://gihyo.jp/article/2025/08/android-weekly-topics-250807?utm_source=feed",
+      "pubDate": "2025-08-07T00:00:00.000Z",
+      "contentSnippet": "Android XRは、Project Moohanの名前で呼ばれており、Samsungがデバイスを開発中で、2025年内（Q3からQ4）には発売されるとされています。",
       "param": "gihyo_jp"
     },
     {
@@ -8669,17 +8697,17 @@
       "param": "gihyo_jp"
     },
     {
-      "title": "Chrome OSとAndroidの統合、Made by Googleイベントなど",
-      "link": "https://gihyo.jp/article/2025/07/android-weekly-topics-250724?utm_source=feed",
-      "pubDate": "2025-07-24T00:00:00.000Z",
-      "contentSnippet": "今週は、小ネタながらAndroid関連の話題がいくつかあったので、気になるものをピックアップしていきます。",
-      "param": "gihyo_jp"
-    },
-    {
       "title": "LangChain4jを使ってみよう",
       "link": "https://gihyo.jp/article/2025/07/start-java-ai-programming-02?utm_source=feed",
       "pubDate": "2025-07-24T00:00:00.000Z",
       "contentSnippet": "今回は、LLMへの接続に必要な処理を共通化する定番ライブラリであるLangChain4jを使ってチャットアプリを作っていきます。",
+      "param": "gihyo_jp"
+    },
+    {
+      "title": "Chrome OSとAndroidの統合、Made by Googleイベントなど",
+      "link": "https://gihyo.jp/article/2025/07/android-weekly-topics-250724?utm_source=feed",
+      "pubDate": "2025-07-24T00:00:00.000Z",
+      "contentSnippet": "今週は、小ネタながらAndroid関連の話題がいくつかあったので、気になるものをピックアップしていきます。",
       "param": "gihyo_jp"
     },
     {
@@ -9173,17 +9201,17 @@
       "param": "gihyo_jp"
     },
     {
-      "title": "3DPでキューブパズルを自作してみる(1) ～構造の理解～",
-      "link": "https://gihyo.jp/article/2025/06/3dp-jungle-12?utm_source=feed",
-      "pubDate": "2025-06-24T23:59:00.000Z",
-      "contentSnippet": "今回から数回にわたり、私がルービックキューブを模したおもちゃを3DPで自作した際の工程を紹介します。",
-      "param": "gihyo_jp"
-    },
-    {
       "title": "第868回　UbuntuでAMD Radeon RX 9060 XTを使用する",
       "link": "https://gihyo.jp/admin/serial/01/ubuntu-recipe/0868?utm_source=feed",
       "pubDate": "2025-06-24T23:59:00.000Z",
       "contentSnippet": "今回はASRock DeskMeet X300にRD-RX9060XT-E16GB/DFを取り付け、Ubuntu 24.04 LTSを使用する方法を紹介します。",
+      "param": "gihyo_jp"
+    },
+    {
+      "title": "3DPでキューブパズルを自作してみる(1) ～構造の理解～",
+      "link": "https://gihyo.jp/article/2025/06/3dp-jungle-12?utm_source=feed",
+      "pubDate": "2025-06-24T23:59:00.000Z",
+      "contentSnippet": "今回から数回にわたり、私がルービックキューブを模したおもちゃを3DPで自作した際の工程を紹介します。",
       "param": "gihyo_jp"
     },
     {

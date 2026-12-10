@@ -4,10 +4,24 @@
   "description": "first of all, kawarimidoll",
   "items": [
     {
+      "title": "JSONにコメントやunionを足したデータ形式Ziggyが良さげかも",
+      "link": "https://kawarimidoll.com/posts/202612101/",
+      "pubDate": "2026-12-10T00:00:00.000Z",
+      "contentSnippet": "JSONにタグ付きunionやコメントを足したデータ形式と、そのスキーマ、そしてCLIをまとめたZiggyの紹介です。",
+      "param": "kawarimidoll"
+    },
+    {
       "title": "バイナリひとつでラジオ局を建てられるTinyIceが良さげかも",
       "link": "https://kawarimidoll.com/posts/202612091/",
       "pubDate": "2026-12-09T00:00:00.000Z",
       "contentSnippet": "音声と映像を簡単に配信できるIcecast互換のストリーミングサーバーTinyIceの紹介です。",
+      "param": "kawarimidoll"
+    },
+    {
+      "title": "WebKitベースでArc風にブラウジングできるZigzagが良さげかも",
+      "link": "https://kawarimidoll.com/posts/202612092/",
+      "pubDate": "2026-12-09T00:00:00.000Z",
+      "contentSnippet": "タブをサイドバーのスペースにまとめるArc風の操作をmacOS組み込みのWebKitで実現したブラウザZigzagの紹介です。",
       "param": "kawarimidoll"
     },
     {
