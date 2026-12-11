@@ -4,10 +4,24 @@
   "description": "first of all, kawarimidoll",
   "items": [
     {
+      "title": "Docker Desktopを小さなデーモン1つに置き換えるKiriが良さげかも",
+      "link": "https://kawarimidoll.com/posts/202612111/",
+      "pubDate": "2026-12-11T00:00:00.000Z",
+      "contentSnippet": "手元のdockerコマンドやComposeをそのまま使いながら、Docker Desktopより軽くコンテナを動かせるランタイムKiriの紹介です。",
+      "param": "kawarimidoll"
+    },
+    {
       "title": "JSONにコメントやunionを足したデータ形式Ziggyが良さげかも",
       "link": "https://kawarimidoll.com/posts/202612101/",
       "pubDate": "2026-12-10T00:00:00.000Z",
       "contentSnippet": "JSONにタグ付きunionやコメントを足したデータ形式と、そのスキーマ、そしてCLIをまとめたZiggyの紹介です。",
+      "param": "kawarimidoll"
+    },
+    {
+      "title": "画面に指示棒を表示できるTinyHandが良さげかも",
+      "link": "https://kawarimidoll.com/posts/202612102/",
+      "pubDate": "2026-12-10T00:00:00.000Z",
+      "contentSnippet": "マウスカーソルの代わりに指示棒を表示して、画面の一部を示したり描き込んだりできるmacOSアプリTinyHandの紹介です。",
       "param": "kawarimidoll"
     },
     {

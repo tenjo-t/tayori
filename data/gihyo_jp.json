@@ -3,6 +3,27 @@
   "title": "gihyo.jp",
   "items": [
     {
+      "title": "Ubuntu Certified Security Scanner Program，ポスト量子暗号（PQC）への移行，Ubuntu 27.04（tenacious）の開発：26.04 to 26.10のアップグレードの開始・ドキュメントの統合",
+      "link": "https://gihyo.jp/admin/clip/01/ubuntu-topics/202612/11?utm_source=feed",
+      "pubDate": "2026-12-11T01:03:26.000Z",
+      "contentSnippet": "Ubuntu向けセキュリティスキャナーの認定制度が始まりました。新たに登場するUbuntu Certified Security Scanner Programは，Ubuntu向けのセキュリティスキャナーがUbuntu上で「false ne",
+      "param": "gihyo_jp"
+    },
+    {
+      "title": "dotsを使ってみよう！",
+      "link": "https://gihyo.jp/article/2026/12/start-dots?utm_source=feed",
+      "pubDate": "2026-12-10T08:55:35.000Z",
+      "contentSnippet": "OpenAIのdotsはクラウド上で、やり取りしていない間も任された作業を進め、重要な変化に気づくと自分から知らせてくれるAIアシスタントです。個々のアシスタントを、OpenAIは「dot」と呼んでいます。",
+      "param": "gihyo_jp"
+    },
+    {
+      "title": "Zed、GPU駆動のRust UIフレームワーク「GPUI」を専用リポジトリで公開",
+      "link": "https://gihyo.jp/article/2026/12/gpui-own-repository?utm_source=feed",
+      "pubDate": "2026-12-10T04:43:00.000Z",
+      "contentSnippet": "Zed Industriesは2026年12月9日、AIコードエディタZedの描画を行うUIフレームワーク「GPUI」をZed本体のリポジトリから切り出し、専用のGitHubリポジトリに移行したことを発表した。",
+      "param": "gihyo_jp"
+    },
+    {
       "title": "第5回　エージェントに画面を渡す時代の作法。権限とプロンプトインジェクションと日本の残り",
       "link": "https://gihyo.jp/article/2026/12/gemini-intelligence-05?utm_source=feed",
       "pubDate": "2026-12-10T00:16:00.000Z",
@@ -6639,17 +6660,17 @@
       "param": "gihyo_jp"
     },
     {
-      "title": "2026年、日本のソフトウェア開発を変える5つの潮流",
-      "link": "https://gihyo.jp/article/2025/12/5-trends-that-transform-software-development-in-japan-2026?utm_source=feed",
-      "pubDate": "2025-12-15T23:59:00.000Z",
-      "contentSnippet": "AIエージェントについて、今後1年間に起こるだろう、変化を推進する主要因と、日本の組織に対する戦略的影響を、5つの予測として以下に紹介します。",
-      "param": "gihyo_jp"
-    },
-    {
       "title": "サーフェスは怖くない ～複雑な形のモデリング～",
       "link": "https://gihyo.jp/article/2025/12/3dp-jungle-15?utm_source=feed",
       "pubDate": "2025-12-15T23:59:00.000Z",
       "contentSnippet": "Fusionで3Dモデリングをする際にはソリッドタブにある押し出し、回転、ロフトなどでほとんどの形を作れますが、複雑なカーブ、よじれ・ねじれなどは表現することが困難です。そんなとき使えるのがサーフェスタブ内にあるサーフェスモデリング機能です",
+      "param": "gihyo_jp"
+    },
+    {
+      "title": "2026年、日本のソフトウェア開発を変える5つの潮流",
+      "link": "https://gihyo.jp/article/2025/12/5-trends-that-transform-software-development-in-japan-2026?utm_source=feed",
+      "pubDate": "2025-12-15T23:59:00.000Z",
+      "contentSnippet": "AIエージェントについて、今後1年間に起こるだろう、変化を推進する主要因と、日本の組織に対する戦略的影響を、5つの予測として以下に紹介します。",
       "param": "gihyo_jp"
     },
     {
@@ -8088,17 +8109,17 @@
       "param": "gihyo_jp"
     },
     {
-      "title": "自由か、それとも安全か。Androidで開発者認定を導入",
-      "link": "https://gihyo.jp/article/2025/09/android-weekly-topics-250904?utm_source=feed",
-      "pubDate": "2025-09-04T00:07:00.000Z",
-      "contentSnippet": "8月26日、GoogleはAndroid Developer BlogでPlayストア外からアプリをインストールする「サイドロード」の安全性を高めるために、開発者認証制度（Developer Verification）を導入する計画を発表し",
-      "param": "gihyo_jp"
-    },
-    {
       "title": "みてね写真プリントML自動提案の仕組み",
       "link": "https://gihyo.jp/article/2025/09/mitene-12-printphoto?utm_source=feed",
       "pubDate": "2025-09-04T00:07:00.000Z",
       "contentSnippet": "みてね×gihyo.jpスペシャル企画。12回目はML自動提案による写真プリントの仕組みについて解説します。",
+      "param": "gihyo_jp"
+    },
+    {
+      "title": "自由か、それとも安全か。Androidで開発者認定を導入",
+      "link": "https://gihyo.jp/article/2025/09/android-weekly-topics-250904?utm_source=feed",
+      "pubDate": "2025-09-04T00:07:00.000Z",
+      "contentSnippet": "8月26日、GoogleはAndroid Developer BlogでPlayストア外からアプリをインストールする「サイドロード」の安全性を高めるために、開発者認証制度（Developer Verification）を導入する計画を発表し",
       "param": "gihyo_jp"
     },
     {
@@ -8459,17 +8480,17 @@
       "param": "gihyo_jp"
     },
     {
-      "title": "コンテクストから始まるプレイドのAI技術戦略――AIを最大活用するための技術とエンジニアチーム",
-      "link": "https://gihyo.jp/article/2025/08/plaid-ai?utm_source=feed",
-      "pubDate": "2025-08-07T00:00:00.000Z",
-      "contentSnippet": "「データによって人の価値を最大化する」をミッションに掲げるプレイドは、企業への支援を通じて、そこで生成・解析されるデータを生活者一人ひとりの体験価値に還元していくことを目指し、データと技術を最大限活用したプロダクトやソリューションを日々開発",
-      "param": "gihyo_jp"
-    },
-    {
       "title": "Android XRとGeminiの組み合わせで起こる化学変化とは",
       "link": "https://gihyo.jp/article/2025/08/android-weekly-topics-250807?utm_source=feed",
       "pubDate": "2025-08-07T00:00:00.000Z",
       "contentSnippet": "Android XRは、Project Moohanの名前で呼ばれており、Samsungがデバイスを開発中で、2025年内（Q3からQ4）には発売されるとされています。",
+      "param": "gihyo_jp"
+    },
+    {
+      "title": "コンテクストから始まるプレイドのAI技術戦略――AIを最大活用するための技術とエンジニアチーム",
+      "link": "https://gihyo.jp/article/2025/08/plaid-ai?utm_source=feed",
+      "pubDate": "2025-08-07T00:00:00.000Z",
+      "contentSnippet": "「データによって人の価値を最大化する」をミッションに掲げるプレイドは、企業への支援を通じて、そこで生成・解析されるデータを生活者一人ひとりの体験価値に還元していくことを目指し、データと技術を最大限活用したプロダクトやソリューションを日々開発",
       "param": "gihyo_jp"
     },
     {
@@ -8697,17 +8718,17 @@
       "param": "gihyo_jp"
     },
     {
-      "title": "LangChain4jを使ってみよう",
-      "link": "https://gihyo.jp/article/2025/07/start-java-ai-programming-02?utm_source=feed",
-      "pubDate": "2025-07-24T00:00:00.000Z",
-      "contentSnippet": "今回は、LLMへの接続に必要な処理を共通化する定番ライブラリであるLangChain4jを使ってチャットアプリを作っていきます。",
-      "param": "gihyo_jp"
-    },
-    {
       "title": "Chrome OSとAndroidの統合、Made by Googleイベントなど",
       "link": "https://gihyo.jp/article/2025/07/android-weekly-topics-250724?utm_source=feed",
       "pubDate": "2025-07-24T00:00:00.000Z",
       "contentSnippet": "今週は、小ネタながらAndroid関連の話題がいくつかあったので、気になるものをピックアップしていきます。",
+      "param": "gihyo_jp"
+    },
+    {
+      "title": "LangChain4jを使ってみよう",
+      "link": "https://gihyo.jp/article/2025/07/start-java-ai-programming-02?utm_source=feed",
+      "pubDate": "2025-07-24T00:00:00.000Z",
+      "contentSnippet": "今回は、LLMへの接続に必要な処理を共通化する定番ライブラリであるLangChain4jを使ってチャットアプリを作っていきます。",
       "param": "gihyo_jp"
     },
     {
@@ -9201,17 +9222,17 @@
       "param": "gihyo_jp"
     },
     {
-      "title": "第868回　UbuntuでAMD Radeon RX 9060 XTを使用する",
-      "link": "https://gihyo.jp/admin/serial/01/ubuntu-recipe/0868?utm_source=feed",
-      "pubDate": "2025-06-24T23:59:00.000Z",
-      "contentSnippet": "今回はASRock DeskMeet X300にRD-RX9060XT-E16GB/DFを取り付け、Ubuntu 24.04 LTSを使用する方法を紹介します。",
-      "param": "gihyo_jp"
-    },
-    {
       "title": "3DPでキューブパズルを自作してみる(1) ～構造の理解～",
       "link": "https://gihyo.jp/article/2025/06/3dp-jungle-12?utm_source=feed",
       "pubDate": "2025-06-24T23:59:00.000Z",
       "contentSnippet": "今回から数回にわたり、私がルービックキューブを模したおもちゃを3DPで自作した際の工程を紹介します。",
+      "param": "gihyo_jp"
+    },
+    {
+      "title": "第868回　UbuntuでAMD Radeon RX 9060 XTを使用する",
+      "link": "https://gihyo.jp/admin/serial/01/ubuntu-recipe/0868?utm_source=feed",
+      "pubDate": "2025-06-24T23:59:00.000Z",
+      "contentSnippet": "今回はASRock DeskMeet X300にRD-RX9060XT-E16GB/DFを取り付け、Ubuntu 24.04 LTSを使用する方法を紹介します。",
       "param": "gihyo_jp"
     },
     {

@@ -4,6 +4,13 @@
   "description": "Web フロントエンド要素多めの技術ブログです。週に1度更新されます。",
   "items": [
     {
+      "title": "SolidJS 2.0 の Async Solid を理解する",
+      "link": "https://azukiazusa.dev/blog/solidjs-2-async-solid",
+      "pubDate": "2026-12-10T11:16:00.000Z",
+      "contentSnippet": "フロントエンドでデータ取得や更新を非同期にすると、ローディングフラグや競合対策がコンポーネント中に散らばりやすくなります。SolidJS 2.0 の Async Solid は非同期処理をリアクティブグラフの内部に取り込み、更新中は前の画面",
+      "param": "azukiazusa"
+    },
+    {
       "title": "pnpm 12.26 の aqua: プロトコルで gh や jq を devDependencies として管理する",
       "link": "https://azukiazusa.dev/blog/pnpm-aqua-protocol-dev-dependencies",
       "pubDate": "2026-12-06T02:27:00.000Z",
@@ -3196,17 +3203,17 @@
       "param": "azukiazusa"
     },
     {
-      "title": "【Vue.js】script setup 構文がすごくすごい",
-      "link": "https://azukiazusa.dev/blog/vue-js-script-setup",
-      "pubDate": "2021-09-25T15:00:00.000Z",
-      "contentSnippet": "Vue.js 3.x から script setup 構文が使えるようになりました。これは単一ファイルコンポーネント(SFC)内で Composition API を使用している際に使える糖衣構文です。下記のようなメリットを得ることができ、",
-      "param": "azukiazusa"
-    },
-    {
       "title": "Vuex 5 でどのように変わるのか。",
       "link": "https://azukiazusa.dev/blog/vuex-5",
       "pubDate": "2021-09-25T15:00:00.000Z",
       "contentSnippet": "現在リリースされている最新のバージョンは Vuex 4 です。 これは Vuex 3 と互換性のあるバージョンで Vue 3 で使用するためのものであり、 Vuex 3 と同じ API となっています。  Vuex 5 は Vue 3 にお",
+      "param": "azukiazusa"
+    },
+    {
+      "title": "【Vue.js】script setup 構文がすごくすごい",
+      "link": "https://azukiazusa.dev/blog/vue-js-script-setup",
+      "pubDate": "2021-09-25T15:00:00.000Z",
+      "contentSnippet": "Vue.js 3.x から script setup 構文が使えるようになりました。これは単一ファイルコンポーネント(SFC)内で Composition API を使用している際に使える糖衣構文です。下記のようなメリットを得ることができ、",
       "param": "azukiazusa"
     },
     {

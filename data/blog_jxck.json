@@ -3,6 +3,20 @@
   "title": "blog.jxck.io",
   "items": [
     {
+      "title": "PQC 移行の難しさと自前で持たない暗号化",
+      "link": "https://blog.jxck.io/entries/2026-12-11/migrate-to-pqc.html",
+      "pubDate": "2026-12-11T00:00:00.000Z",
+      "contentSnippet": "量子コンピュータの実現を待たずに、PQC への移行が前倒しされる時代に突入した。では、具体的に何をどう対応すれば良いのだろうか?対応するうえでの懸念点などについて解説する。この記事は、サイバーセキュリティアドベントカレンダー 6 日目である",
+      "param": "blog_jxck"
+    },
+    {
+      "title": "AI 時代の「暗号化」の危機と、急がれる PQC 移行",
+      "link": "https://blog.jxck.io/entries/2026-12-10/ec-to-pqc.html",
+      "pubDate": "2026-12-10T00:00:00.000Z",
+      "contentSnippet": "",
+      "param": "blog_jxck"
+    },
+    {
       "title": "次世代 Web カンファレンス 2027 開催告知",
       "link": "https://blog.jxck.io/entries/2026-11-30/next-web-conf-2027.html",
       "pubDate": "2026-11-30T00:00:00.000Z",
