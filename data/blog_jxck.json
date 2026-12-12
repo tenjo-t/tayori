@@ -3,6 +3,13 @@
   "title": "blog.jxck.io",
   "items": [
     {
+      "title": "新しい gTLD の .web ドメインについて",
+      "link": "https://blog.jxck.io/entries/2026-12-12/dot-web-gtld.html",
+      "pubDate": "2026-12-12T00:00:00.000Z",
+      "contentSnippet": "最初の提案から 25 年以上経ち、ついに .web ドメインが gTLD に追加された。このドメインの意味と、取得するかどうかについて解説する。",
+      "param": "blog_jxck"
+    },
+    {
       "title": "PQC 移行の難しさと自前で持たない暗号化",
       "link": "https://blog.jxck.io/entries/2026-12-11/migrate-to-pqc.html",
       "pubDate": "2026-12-11T00:00:00.000Z",
