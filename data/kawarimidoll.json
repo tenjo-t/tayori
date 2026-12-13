@@ -4,10 +4,24 @@
   "description": "first of all, kawarimidoll",
   "items": [
     {
+      "title": "どの既存エンジンにも頼らずイチから作られたブラウザLadybirdが良さげかも",
+      "link": "https://kawarimidoll.com/posts/202612131/",
+      "pubDate": "2026-12-13T00:00:00.000Z",
+      "contentSnippet": "Chromium、Gecko、WebKitのどれでもない新しいエンジンで動くWebブラウザLadybirdの紹介です。",
+      "param": "kawarimidoll"
+    },
+    {
       "title": "CalDAV互換のタスク管理アプリChiriが良さげかも",
       "link": "https://kawarimidoll.com/posts/202612121/",
       "pubDate": "2026-12-12T00:00:00.000Z",
       "contentSnippet": "CalDAVサーバーにあるタスクを管理できるGUIアプリChiriの紹介です。",
+      "param": "kawarimidoll"
+    },
+    {
+      "title": "Arcをショートカットや細かい機能までそのまま置き換えられるCraが良さげかも",
+      "link": "https://kawarimidoll.com/posts/202612122/",
+      "pubDate": "2026-12-12T00:00:00.000Z",
+      "contentSnippet": "Arcの機能をひととおり作り直したオープンソースのmacOS用ブラウザCraの紹介です。",
       "param": "kawarimidoll"
     },
     {
