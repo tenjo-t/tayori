@@ -4,10 +4,24 @@
   "description": "first of all, kawarimidoll",
   "items": [
     {
+      "title": "Typstの差分をTypstで可視化するtypdiffが良さげかも",
+      "link": "https://kawarimidoll.com/posts/202612141/",
+      "pubDate": "2026-12-14T00:00:00.000Z",
+      "contentSnippet": "2つのTypstファイルを比べて追加箇所と削除箇所を色付きで示したTypst文書を出力するtypdiffの紹介です。",
+      "param": "kawarimidoll"
+    },
+    {
       "title": "どの既存エンジンにも頼らずイチから作られたブラウザLadybirdが良さげかも",
       "link": "https://kawarimidoll.com/posts/202612131/",
       "pubDate": "2026-12-13T00:00:00.000Z",
       "contentSnippet": "Chromium、Gecko、WebKitのどれでもない新しいエンジンで動くWebブラウザLadybirdの紹介です。",
+      "param": "kawarimidoll"
+    },
+    {
+      "title": "Spaceごとにログインを分けられるブラウザCrestが良さげかも",
+      "link": "https://kawarimidoll.com/posts/202612132/",
+      "pubDate": "2026-12-13T00:00:00.000Z",
+      "contentSnippet": "Spaceごとに認証情報や履歴などを分けて使えるAppleデバイス向けのオープンソースブラウザCrestの紹介です。",
       "param": "kawarimidoll"
     },
     {
