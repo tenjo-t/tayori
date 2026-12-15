@@ -4,10 +4,24 @@
   "description": "first of all, kawarimidoll",
   "items": [
     {
+      "title": "ディスクの速度も健康度も重いファイルも1画面で診られるdiskwatchが良さげかも",
+      "link": "https://kawarimidoll.com/posts/202612151/",
+      "pubDate": "2026-12-15T00:00:00.000Z",
+      "contentSnippet": "ディスクのI/Oや容量といった情報を1つの画面にまとめて表示するTUIのdiskwatchの紹介です。",
+      "param": "kawarimidoll"
+    },
+    {
       "title": "Typstの差分をTypstで可視化するtypdiffが良さげかも",
       "link": "https://kawarimidoll.com/posts/202612141/",
       "pubDate": "2026-12-14T00:00:00.000Z",
       "contentSnippet": "2つのTypstファイルを比べて追加箇所と削除箇所を色付きで示したTypst文書を出力するtypdiffの紹介です。",
+      "param": "kawarimidoll"
+    },
+    {
+      "title": "開発者向け機能を重視したArc風ブラウザYalqenが良さげかも",
+      "link": "https://kawarimidoll.com/posts/202612142/",
+      "pubDate": "2026-12-14T00:00:00.000Z",
+      "contentSnippet": "プロジェクトごとにタブをまとめられるMac開発者向けのブラウザYalqenの紹介です。",
       "param": "kawarimidoll"
     },
     {
