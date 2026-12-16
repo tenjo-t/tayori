@@ -4,10 +4,24 @@
   "description": "first of all, kawarimidoll",
   "items": [
     {
+      "title": "TUIのDBクライアントsabiqlが良さげかも",
+      "link": "https://kawarimidoll.com/posts/202612161/",
+      "pubDate": "2026-12-16T00:00:00.000Z",
+      "contentSnippet": "手元のpsqlなどのコマンドを使ってPostgreSQL・MySQL・SQLiteをターミナルで閲覧・編集できるsabiqlの紹介です。",
+      "param": "kawarimidoll"
+    },
+    {
       "title": "ディスクの速度も健康度も重いファイルも1画面で診られるdiskwatchが良さげかも",
       "link": "https://kawarimidoll.com/posts/202612151/",
       "pubDate": "2026-12-15T00:00:00.000Z",
       "contentSnippet": "ディスクのI/Oや容量といった情報を1つの画面にまとめて表示するTUIのdiskwatchの紹介です。",
+      "param": "kawarimidoll"
+    },
+    {
+      "title": "クリックでメニューバーのアプリを出し入れできるPunktoが良さげかも",
+      "link": "https://kawarimidoll.com/posts/202612152/",
+      "pubDate": "2026-12-15T00:00:00.000Z",
+      "contentSnippet": "macOSのメニューバーに並ぶアイコンを隠して整理するPunktoの紹介です。",
       "param": "kawarimidoll"
     },
     {

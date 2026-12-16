@@ -3,6 +3,48 @@
   "title": "gihyo.jp",
   "items": [
     {
+      "title": "第939回　Ubuntuで始める高機能バイナリ解析ツール「radare2」入門",
+      "link": "https://gihyo.jp/admin/serial/01/ubuntu-recipe/0939?utm_source=feed",
+      "pubDate": "2026-12-16T01:01:10.000Z",
+      "contentSnippet": "高機能なバイナリ解析ツールである「radare2」を用いて、情報・文字列・関数・実行時の状態を確認する基本的な方法を紹介します。",
+      "param": "gihyo_jp"
+    },
+    {
+      "title": "Meta、コードの形式検証を支援する「code-proof」を公開 ——AIエージェントが証明を組み立て、Leanが検査",
+      "link": "https://gihyo.jp/article/2026/12/meta-code-proof?utm_source=feed",
+      "pubDate": "2026-12-15T11:07:14.000Z",
+      "contentSnippet": "Metaは2026年12月14日、コーディングエージェント向けの形式検証スキル「code-proof」をGitHubで公開した。Claude CodeやCodex、GitHub Copilotなどに導入できる。",
+      "param": "gihyo_jp"
+    },
+    {
+      "title": "OpenAI、ChatGPTのChatとWorkを統合 ――推論レベル「即時」ではテキストチャットが引き続き無制限",
+      "link": "https://gihyo.jp/article/2026/12/chatgpt-chat-work-unification?utm_source=feed",
+      "pubDate": "2026-12-15T08:24:33.000Z",
+      "contentSnippet": "OpenAIは2026年12月14日、ChatGPTのProプランで「Chat」と「Work」の統合を始めたと発表した。ChatGPTの公式Xアカウントによると、PlusとBusinessには今週後半に提供する予定。",
+      "param": "gihyo_jp"
+    },
+    {
+      "title": "Linuxを支え続けて30年、Greg Kroah-Hartmanが語るAIコーディング時代のメンテナーとコミュニティ",
+      "link": "https://gihyo.jp/article/2026/12/greg-kh-interview?utm_source=feed",
+      "pubDate": "2026-12-15T06:22:00.000Z",
+      "contentSnippet": "Linus TorvaldsとともにLinuxカーネル開発を約30年に渡って支えてきたカーネルメンテナーとして、世界中の開発者からリスペクトされる“GKH”ことGreg Kroah-Hartmanに、AI時代のLinuxカーネル開発、メンテ",
+      "param": "gihyo_jp"
+    },
+    {
+      "title": "OpenAI、リアルタイムで対話しながらデスクトップ操作をAIに任せられる「Skydive」を発表 ——macOS版から提供",
+      "link": "https://gihyo.jp/article/2026/12/openai-skydive?utm_source=feed",
+      "pubDate": "2026-12-15T05:21:07.000Z",
+      "contentSnippet": "OpenAIは2026年12月14日、macOS版ChatGPTアプリで「Skydive」の提供を順次始めた。音声やテキストで作業を頼むと、SkydiveがMacの画面を読み取り、必要に応じてアプリを切り替えながらクリックや文字入力などを行",
+      "param": "gihyo_jp"
+    },
+    {
+      "title": "Cloudflareの主な機能を自社環境で実行できる「Cloudflare Everywhere」発表",
+      "link": "https://gihyo.jp/article/2026/12/cloudflare-everywhere?utm_source=feed",
+      "pubDate": "2026-12-15T01:25:00.000Z",
+      "contentSnippet": "Cloudflareは2026年12月14日、同社のグローバルネットワーク外にCloudflareプラットフォームの主要機能を展開できる新サービス「Cloudflare Everywhere」を発表した。",
+      "param": "gihyo_jp"
+    },
+    {
       "title": "GoogleドライブでHTMLファイルをWebページとしてプレビュー可能に",
       "link": "https://gihyo.jp/article/2026/12/html-native-preview-in-google-drive?utm_source=feed",
       "pubDate": "2026-12-14T02:33:00.000Z",
@@ -6688,17 +6730,17 @@
       "param": "gihyo_jp"
     },
     {
-      "title": "サーフェスは怖くない ～複雑な形のモデリング～",
-      "link": "https://gihyo.jp/article/2025/12/3dp-jungle-15?utm_source=feed",
-      "pubDate": "2025-12-15T23:59:00.000Z",
-      "contentSnippet": "Fusionで3Dモデリングをする際にはソリッドタブにある押し出し、回転、ロフトなどでほとんどの形を作れますが、複雑なカーブ、よじれ・ねじれなどは表現することが困難です。そんなとき使えるのがサーフェスタブ内にあるサーフェスモデリング機能です",
-      "param": "gihyo_jp"
-    },
-    {
       "title": "2026年、日本のソフトウェア開発を変える5つの潮流",
       "link": "https://gihyo.jp/article/2025/12/5-trends-that-transform-software-development-in-japan-2026?utm_source=feed",
       "pubDate": "2025-12-15T23:59:00.000Z",
       "contentSnippet": "AIエージェントについて、今後1年間に起こるだろう、変化を推進する主要因と、日本の組織に対する戦略的影響を、5つの予測として以下に紹介します。",
+      "param": "gihyo_jp"
+    },
+    {
+      "title": "サーフェスは怖くない ～複雑な形のモデリング～",
+      "link": "https://gihyo.jp/article/2025/12/3dp-jungle-15?utm_source=feed",
+      "pubDate": "2025-12-15T23:59:00.000Z",
+      "contentSnippet": "Fusionで3Dモデリングをする際にはソリッドタブにある押し出し、回転、ロフトなどでほとんどの形を作れますが、複雑なカーブ、よじれ・ねじれなどは表現することが困難です。そんなとき使えるのがサーフェスタブ内にあるサーフェスモデリング機能です",
       "param": "gihyo_jp"
     },
     {
@@ -8137,17 +8179,17 @@
       "param": "gihyo_jp"
     },
     {
-      "title": "みてね写真プリントML自動提案の仕組み",
-      "link": "https://gihyo.jp/article/2025/09/mitene-12-printphoto?utm_source=feed",
-      "pubDate": "2025-09-04T00:07:00.000Z",
-      "contentSnippet": "みてね×gihyo.jpスペシャル企画。12回目はML自動提案による写真プリントの仕組みについて解説します。",
-      "param": "gihyo_jp"
-    },
-    {
       "title": "自由か、それとも安全か。Androidで開発者認定を導入",
       "link": "https://gihyo.jp/article/2025/09/android-weekly-topics-250904?utm_source=feed",
       "pubDate": "2025-09-04T00:07:00.000Z",
       "contentSnippet": "8月26日、GoogleはAndroid Developer BlogでPlayストア外からアプリをインストールする「サイドロード」の安全性を高めるために、開発者認証制度（Developer Verification）を導入する計画を発表し",
+      "param": "gihyo_jp"
+    },
+    {
+      "title": "みてね写真プリントML自動提案の仕組み",
+      "link": "https://gihyo.jp/article/2025/09/mitene-12-printphoto?utm_source=feed",
+      "pubDate": "2025-09-04T00:07:00.000Z",
+      "contentSnippet": "みてね×gihyo.jpスペシャル企画。12回目はML自動提案による写真プリントの仕組みについて解説します。",
       "param": "gihyo_jp"
     },
     {
@@ -8508,17 +8550,17 @@
       "param": "gihyo_jp"
     },
     {
-      "title": "Android XRとGeminiの組み合わせで起こる化学変化とは",
-      "link": "https://gihyo.jp/article/2025/08/android-weekly-topics-250807?utm_source=feed",
-      "pubDate": "2025-08-07T00:00:00.000Z",
-      "contentSnippet": "Android XRは、Project Moohanの名前で呼ばれており、Samsungがデバイスを開発中で、2025年内（Q3からQ4）には発売されるとされています。",
-      "param": "gihyo_jp"
-    },
-    {
       "title": "コンテクストから始まるプレイドのAI技術戦略――AIを最大活用するための技術とエンジニアチーム",
       "link": "https://gihyo.jp/article/2025/08/plaid-ai?utm_source=feed",
       "pubDate": "2025-08-07T00:00:00.000Z",
       "contentSnippet": "「データによって人の価値を最大化する」をミッションに掲げるプレイドは、企業への支援を通じて、そこで生成・解析されるデータを生活者一人ひとりの体験価値に還元していくことを目指し、データと技術を最大限活用したプロダクトやソリューションを日々開発",
+      "param": "gihyo_jp"
+    },
+    {
+      "title": "Android XRとGeminiの組み合わせで起こる化学変化とは",
+      "link": "https://gihyo.jp/article/2025/08/android-weekly-topics-250807?utm_source=feed",
+      "pubDate": "2025-08-07T00:00:00.000Z",
+      "contentSnippet": "Android XRは、Project Moohanの名前で呼ばれており、Samsungがデバイスを開発中で、2025年内（Q3からQ4）には発売されるとされています。",
       "param": "gihyo_jp"
     },
     {
@@ -8746,17 +8788,17 @@
       "param": "gihyo_jp"
     },
     {
-      "title": "Chrome OSとAndroidの統合、Made by Googleイベントなど",
-      "link": "https://gihyo.jp/article/2025/07/android-weekly-topics-250724?utm_source=feed",
-      "pubDate": "2025-07-24T00:00:00.000Z",
-      "contentSnippet": "今週は、小ネタながらAndroid関連の話題がいくつかあったので、気になるものをピックアップしていきます。",
-      "param": "gihyo_jp"
-    },
-    {
       "title": "LangChain4jを使ってみよう",
       "link": "https://gihyo.jp/article/2025/07/start-java-ai-programming-02?utm_source=feed",
       "pubDate": "2025-07-24T00:00:00.000Z",
       "contentSnippet": "今回は、LLMへの接続に必要な処理を共通化する定番ライブラリであるLangChain4jを使ってチャットアプリを作っていきます。",
+      "param": "gihyo_jp"
+    },
+    {
+      "title": "Chrome OSとAndroidの統合、Made by Googleイベントなど",
+      "link": "https://gihyo.jp/article/2025/07/android-weekly-topics-250724?utm_source=feed",
+      "pubDate": "2025-07-24T00:00:00.000Z",
+      "contentSnippet": "今週は、小ネタながらAndroid関連の話題がいくつかあったので、気になるものをピックアップしていきます。",
       "param": "gihyo_jp"
     },
     {
@@ -9250,17 +9292,17 @@
       "param": "gihyo_jp"
     },
     {
-      "title": "3DPでキューブパズルを自作してみる(1) ～構造の理解～",
-      "link": "https://gihyo.jp/article/2025/06/3dp-jungle-12?utm_source=feed",
-      "pubDate": "2025-06-24T23:59:00.000Z",
-      "contentSnippet": "今回から数回にわたり、私がルービックキューブを模したおもちゃを3DPで自作した際の工程を紹介します。",
-      "param": "gihyo_jp"
-    },
-    {
       "title": "第868回　UbuntuでAMD Radeon RX 9060 XTを使用する",
       "link": "https://gihyo.jp/admin/serial/01/ubuntu-recipe/0868?utm_source=feed",
       "pubDate": "2025-06-24T23:59:00.000Z",
       "contentSnippet": "今回はASRock DeskMeet X300にRD-RX9060XT-E16GB/DFを取り付け、Ubuntu 24.04 LTSを使用する方法を紹介します。",
+      "param": "gihyo_jp"
+    },
+    {
+      "title": "3DPでキューブパズルを自作してみる(1) ～構造の理解～",
+      "link": "https://gihyo.jp/article/2025/06/3dp-jungle-12?utm_source=feed",
+      "pubDate": "2025-06-24T23:59:00.000Z",
+      "contentSnippet": "今回から数回にわたり、私がルービックキューブを模したおもちゃを3DPで自作した際の工程を紹介します。",
       "param": "gihyo_jp"
     },
     {
