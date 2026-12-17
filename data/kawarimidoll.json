@@ -4,10 +4,24 @@
   "description": "first of all, kawarimidoll",
   "items": [
     {
+      "title": "yaziのような3列表示でKubernetesのリソースを辿れるlfkが良さげかも",
+      "link": "https://kawarimidoll.com/posts/202612171/",
+      "pubDate": "2026-12-17T00:00:00.000Z",
+      "contentSnippet": "yazi風の3列レイアウトでクラスタからコンテナまで所有関係を辿れるKubernetes向けTUIのlfkの紹介です。",
+      "param": "kawarimidoll"
+    },
+    {
       "title": "TUIのDBクライアントsabiqlが良さげかも",
       "link": "https://kawarimidoll.com/posts/202612161/",
       "pubDate": "2026-12-16T00:00:00.000Z",
       "contentSnippet": "手元のpsqlなどのコマンドを使ってPostgreSQL・MySQL・SQLiteをターミナルで閲覧・編集できるsabiqlの紹介です。",
+      "param": "kawarimidoll"
+    },
+    {
+      "title": "デスクトップに雪を降らせるSnowhushが良さげかも",
+      "link": "https://kawarimidoll.com/posts/202612162/",
+      "pubDate": "2026-12-16T00:00:00.000Z",
+      "contentSnippet": "メニューバーやタスクトレイに常駐し、画面に雪や落ち葉、雨、桜を降らせるアプリSnowhushの紹介です。",
       "param": "kawarimidoll"
     },
     {
