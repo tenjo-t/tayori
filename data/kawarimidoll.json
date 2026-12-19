@@ -4,10 +4,24 @@
   "description": "first of all, kawarimidoll",
   "items": [
     {
+      "title": "Goのシングルバイナリで動くコーディングエージェントのzotが良さげかも",
+      "link": "https://kawarimidoll.com/posts/202612191/",
+      "pubDate": "2026-12-19T00:00:00.000Z",
+      "contentSnippet": "シングルバイナリで動くコーディングエージェントzotの紹介です。",
+      "param": "kawarimidoll"
+    },
+    {
       "title": "Raycastの設定を引き継げるコマンドランチャーAsyarが良さげかも",
       "link": "https://kawarimidoll.com/posts/202612181/",
       "pubDate": "2026-12-18T00:00:00.000Z",
       "contentSnippet": "Raycastの設定を取り込めるクロスプラットフォーム対応のOSSコマンドランチャーAsyarの紹介です。",
+      "param": "kawarimidoll"
+    },
+    {
+      "title": "高速軽量なノートアプリのQuietが良さげかも",
+      "link": "https://kawarimidoll.com/posts/202612182/",
+      "pubDate": "2026-12-18T00:00:00.000Z",
+      "contentSnippet": "長い文書でも軽く動き、Markdownとホワイトボードを1か所で書けるノートアプリQuietの紹介です。",
       "param": "kawarimidoll"
     },
     {
