@@ -4,6 +4,13 @@
   "description": "Web フロントエンド要素多めの技術ブログです。週に1度更新されます。",
   "items": [
     {
+      "title": "Node.js の実験的な構造化ログ API node:logger でログ出力と OpenTelemetry 送信を試す",
+      "link": "https://azukiazusa.dev/blog/nodejs-structured-logger",
+      "pubDate": "2026-12-19T02:13:00.000Z",
+      "contentSnippet": "Node.js v28 nightly に構造化ロギングファサードを提供する実験的モジュール node:logger が追加されました。ログイベントを組み立てるロガーと、フィルタリングや出力先を制御するプロバイダーを分離する設計が特徴です。",
+      "param": "azukiazusa"
+    },
+    {
       "title": "ダークモードに対応していないサイトを Safari が自動で暗い配色に変換する Adaptive Dark Mode",
       "link": "https://azukiazusa.dev/blog/safari-adaptive-dark-mode",
       "pubDate": "2026-12-16T10:30:00.000Z",
