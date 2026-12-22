@@ -3,6 +3,13 @@
   "title": "blog.jxck.io",
   "items": [
     {
+      "title": "Google Docs の Markdown サポートで変わる執筆環境",
+      "link": "https://blog.jxck.io/entries/2026-12-21/best-markdown-editor.html",
+      "pubDate": "2026-12-21T00:00:00.000Z",
+      "contentSnippet": "今年、Google Docs が Markdown に対応した。Google Workspace Updates: Preview, edit and collaborate on Markdown (.md) files natively",
+      "param": "blog_jxck"
+    },
+    {
       "title": "新しい gTLD の .web ドメインについて",
       "link": "https://blog.jxck.io/entries/2026-12-12/dot-web-gtld.html",
       "pubDate": "2026-12-12T00:00:00.000Z",
