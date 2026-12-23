@@ -4,10 +4,24 @@
   "description": "first of all, kawarimidoll",
   "items": [
     {
+      "title": "パソコンが遅い原因を突き止めるタスクマネージャTMOGが良さげかも",
+      "link": "https://kawarimidoll.com/posts/202612231/",
+      "pubDate": "2026-12-23T00:00:00.000Z",
+      "contentSnippet": "CPU・メモリ・電力を使っているプロセスを並べてパソコンが遅い原因を探すためのタスクマネージャTMOGの紹介です。",
+      "param": "kawarimidoll"
+    },
+    {
       "title": "コピーや移動を数日後でも取り消せる2ペインファイラーCmdrが良さげかも",
       "link": "https://kawarimidoll.com/posts/202612221/",
       "pubDate": "2026-12-22T00:00:00.000Z",
       "contentSnippet": "Total Commanderのようにキーボードで2つのフォルダを並べて操作できるmacOS向けファイルマネージャCmdrの紹介です。",
+      "param": "kawarimidoll"
+    },
+    {
+      "title": "ブラウザでDockerログをリアルタイム監視できるdozzleが良さげかも",
+      "link": "https://kawarimidoll.com/posts/202612222/",
+      "pubDate": "2026-12-22T00:00:00.000Z",
+      "contentSnippet": "Dockerコンテナのログをブラウザでリアルタイム閲覧できるセルフホストツールdozzleの紹介です。",
       "param": "kawarimidoll"
     },
     {

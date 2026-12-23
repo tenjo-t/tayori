@@ -3,6 +3,13 @@
   "title": "blog.jxck.io",
   "items": [
     {
+      "title": "1Password はどうやって侵害されたのか、そこから学ぶこと",
+      "link": "https://blog.jxck.io/entries/2026-12-22/1password-incident.html",
+      "pubDate": "2026-12-22T00:00:00.000Z",
+      "contentSnippet": "LastPass は過去に漏洩をやらかし、Bitwarden にもインシデントがあったので、1Password は最後の砦だった。ところが、ついにインシデントが報告されてしまった。Vault の中身は漏れていないが、あの堅牢な 1Passw",
+      "param": "blog_jxck"
+    },
+    {
       "title": "Google Docs の Markdown サポートで変わる執筆環境",
       "link": "https://blog.jxck.io/entries/2026-12-21/best-markdown-editor.html",
       "pubDate": "2026-12-21T00:00:00.000Z",
