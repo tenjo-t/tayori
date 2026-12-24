@@ -4,10 +4,24 @@
   "description": "first of all, kawarimidoll",
   "items": [
     {
+      "title": "タブを切り替えてもタイルが崩れないMac用ウィンドウマネージャSpacemanが良さげかも",
+      "link": "https://kawarimidoll.com/posts/202612241/",
+      "pubDate": "2026-12-24T00:00:00.000Z",
+      "contentSnippet": "ネイティブタブの切り替えでも配置が崩れないmacOS用タイリングウィンドウマネージャSpacemanの紹介です。",
+      "param": "kawarimidoll"
+    },
+    {
       "title": "パソコンが遅い原因を突き止めるタスクマネージャTMOGが良さげかも",
       "link": "https://kawarimidoll.com/posts/202612231/",
       "pubDate": "2026-12-23T00:00:00.000Z",
       "contentSnippet": "CPU・メモリ・電力を使っているプロセスを並べてパソコンが遅い原因を探すためのタスクマネージャTMOGの紹介です。",
+      "param": "kawarimidoll"
+    },
+    {
+      "title": "Linuxカーネル規模のdiffも一瞬で開けるdffyが良さげかも",
+      "link": "https://kawarimidoll.com/posts/202612232/",
+      "pubDate": "2026-12-23T00:00:00.000Z",
+      "contentSnippet": "巨大なdiffもすぐに開ける差分ビューアTUIのdffyの紹介です。",
       "param": "kawarimidoll"
     },
     {
