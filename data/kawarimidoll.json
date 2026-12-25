@@ -4,10 +4,24 @@
   "description": "first of all, kawarimidoll",
   "items": [
     {
+      "title": "大量のリポジトリから未コミットや未リリースを探し出せるdrydockが良さげかも",
+      "link": "https://kawarimidoll.com/posts/202612251/",
+      "pubDate": "2026-12-25T00:00:00.000Z",
+      "contentSnippet": "ローカルにある複数のGitリポジトリの状態を一覧し、未コミット・未プッシュ・未リリースのものを色分けや絞り込みで探せるTUIのdrydockの紹介です。",
+      "param": "kawarimidoll"
+    },
+    {
       "title": "タブを切り替えてもタイルが崩れないMac用ウィンドウマネージャSpacemanが良さげかも",
       "link": "https://kawarimidoll.com/posts/202612241/",
       "pubDate": "2026-12-24T00:00:00.000Z",
       "contentSnippet": "ネイティブタブの切り替えでも配置が崩れないmacOS用タイリングウィンドウマネージャSpacemanの紹介です。",
+      "param": "kawarimidoll"
+    },
+    {
+      "title": "手書き文字をそのままフォントにできるDuctusが良さげかも",
+      "link": "https://kawarimidoll.com/posts/202612242/",
+      "pubDate": "2026-12-24T00:00:00.000Z",
+      "contentSnippet": "ブラウザ上で英数字や記号を書いてフォントを作れるWebアプリDuctusの紹介です。",
       "param": "kawarimidoll"
     },
     {

@@ -4,6 +4,13 @@
   "description": "Web フロントエンド要素多めの技術ブログです。週に1度更新されます。",
   "items": [
     {
+      "title": "ウェブアプリケーションエンジニアが AI ゲーム開発を通じて学んだこと",
+      "link": "https://azukiazusa.dev/blog/what-web-engineer-learned-from-ai-game-development",
+      "pubDate": "2026-12-24T11:56:00.000Z",
+      "contentSnippet": "ゲーム開発の経験がほぼゼロのウェブアプリケーションエンジニアが、AI を使ってポーカーゲーム「REAL POKER」の制作に取り組みました。コードをほとんど書かずに開発を進める中で、技術選定や専門用語の知識、実装以外の工程の難しさ、ドメイン",
+      "param": "azukiazusa"
+    },
+    {
       "title": "2026 年に読んでよかった本",
       "link": "https://azukiazusa.dev/blog/books-i-liked-in-2026",
       "pubDate": "2026-12-20T02:04:00.000Z",
