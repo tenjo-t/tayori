@@ -4,10 +4,24 @@
   "description": "first of all, kawarimidoll",
   "items": [
     {
+      "title": "複数Podのログをまとめて見られるKubetailが良さげかも",
+      "link": "https://kawarimidoll.com/posts/202612261/",
+      "pubDate": "2026-12-26T00:00:00.000Z",
+      "contentSnippet": "Kubernetesのワークロードに属する全コンテナのログを1本にまとめてブラウザやターミナルで閲覧できるKubetailの紹介です。",
+      "param": "kawarimidoll"
+    },
+    {
       "title": "大量のリポジトリから未コミットや未リリースを探し出せるdrydockが良さげかも",
       "link": "https://kawarimidoll.com/posts/202612251/",
       "pubDate": "2026-12-25T00:00:00.000Z",
       "contentSnippet": "ローカルにある複数のGitリポジトリの状態を一覧し、未コミット・未プッシュ・未リリースのものを色分けや絞り込みで探せるTUIのdrydockの紹介です。",
+      "param": "kawarimidoll"
+    },
+    {
+      "title": "ブランチごとにNixOSのVMを立てるsproutが良さげかも",
+      "link": "https://kawarimidoll.com/posts/202612252/",
+      "pubDate": "2026-12-25T00:00:00.000Z",
+      "contentSnippet": "Gitのブランチごとに独立したNixOSのmicroVMを立てて、同じポートでも衝突せずに確認できるsproutの紹介です。",
       "param": "kawarimidoll"
     },
     {
