@@ -4,10 +4,24 @@
   "description": "first of all, kawarimidoll",
   "items": [
     {
+      "title": "クリックでも操作できるKubernetes TUIのk10sが良さげかも",
+      "link": "https://kawarimidoll.com/posts/202612271/",
+      "pubDate": "2026-12-27T00:00:00.000Z",
+      "contentSnippet": "選んだリソースで使える操作を画面に表示してくれるKubernetes TUIのk10sの紹介です。",
+      "param": "kawarimidoll"
+    },
+    {
       "title": "複数Podのログをまとめて見られるKubetailが良さげかも",
       "link": "https://kawarimidoll.com/posts/202612261/",
       "pubDate": "2026-12-26T00:00:00.000Z",
       "contentSnippet": "Kubernetesのワークロードに属する全コンテナのログを1本にまとめてブラウザやターミナルで閲覧できるKubetailの紹介です。",
+      "param": "kawarimidoll"
+    },
+    {
+      "title": "昼夜の世界地図で各地の勤務時間を見比べられるterrahourが良さげかも",
+      "link": "https://kawarimidoll.com/posts/202612262/",
+      "pubDate": "2026-12-26T00:00:00.000Z",
+      "contentSnippet": "昼と夜を塗り分けた世界地図と、登録した都市ごとの勤務時間をターミナルに表示する世界時計terrahourの紹介です。",
       "param": "kawarimidoll"
     },
     {

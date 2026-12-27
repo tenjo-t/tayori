@@ -4,6 +4,13 @@
   "description": "Web フロントエンド要素多めの技術ブログです。週に1度更新されます。",
   "items": [
     {
+      "title": "Redux チームによるフルスタック React フレームワーク Redux Waypoint を試してみた",
+      "link": "https://azukiazusa.dev/blog/try-redux-waypoint",
+      "pubDate": "2026-12-26T05:29:00.000Z",
+      "contentSnippet": "Redux Waypoint は Redux チームが開発した Vite ベースのフルスタック React フレームワークです。この記事では Redux Waypoint v0.10.0 の設計と主要な機能を最小の読書リストアプリで試します",
+      "param": "azukiazusa"
+    },
+    {
       "title": "ウェブアプリケーションエンジニアが AI ゲーム開発を通じて学んだこと",
       "link": "https://azukiazusa.dev/blog/what-web-engineer-learned-from-ai-game-development",
       "pubDate": "2026-12-24T11:56:00.000Z",
