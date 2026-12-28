@@ -4,10 +4,24 @@
   "description": "first of all, kawarimidoll",
   "items": [
     {
+      "title": "メニューバーのアイコンをカピバラの中にしまえるCapyBarが良さげかも",
+      "link": "https://kawarimidoll.com/posts/202612281/",
+      "pubDate": "2026-12-28T00:00:00.000Z",
+      "contentSnippet": "macOSのメニューバーアイコンをカピバラの中に隠すCapyBarの紹介です。",
+      "param": "kawarimidoll"
+    },
+    {
       "title": "クリックでも操作できるKubernetes TUIのk10sが良さげかも",
       "link": "https://kawarimidoll.com/posts/202612271/",
       "pubDate": "2026-12-27T00:00:00.000Z",
       "contentSnippet": "選んだリソースで使える操作を画面に表示してくれるKubernetes TUIのk10sの紹介です。",
+      "param": "kawarimidoll"
+    },
+    {
+      "title": "コードの骨組みを取り出せるast-broが良さげかも",
+      "link": "https://kawarimidoll.com/posts/202612272/",
+      "pubDate": "2026-12-27T00:00:00.000Z",
+      "contentSnippet": "AIエージェントがファイルを丸ごと読む代わりにシグネチャの一覧や呼び出し関係を1コマンドで返すコード調査ツールast-broの紹介です。",
       "param": "kawarimidoll"
     },
     {
