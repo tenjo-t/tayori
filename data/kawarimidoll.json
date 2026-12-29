@@ -4,10 +4,24 @@
   "description": "first of all, kawarimidoll",
   "items": [
     {
+      "title": "ブラウザ上でER図を描いてSQLも出せるdrawDBが良さげかも",
+      "link": "https://kawarimidoll.com/posts/202612291/",
+      "pubDate": "2026-12-29T00:00:00.000Z",
+      "contentSnippet": "ブラウザ上でER図を描いてSQLを書き出せるdrawDBの紹介です。",
+      "param": "kawarimidoll"
+    },
+    {
       "title": "メニューバーのアイコンをカピバラの中にしまえるCapyBarが良さげかも",
       "link": "https://kawarimidoll.com/posts/202612281/",
       "pubDate": "2026-12-28T00:00:00.000Z",
       "contentSnippet": "macOSのメニューバーアイコンをカピバラの中に隠すCapyBarの紹介です。",
+      "param": "kawarimidoll"
+    },
+    {
+      "title": "ターミナルに地図を表示できるttymapが良さげかも",
+      "link": "https://kawarimidoll.com/posts/202612282/",
+      "pubDate": "2026-12-28T00:00:00.000Z",
+      "contentSnippet": "OpenStreetMapの地図をターミナルに描き3D表示もできるttymapの紹介です。",
       "param": "kawarimidoll"
     },
     {
