@@ -4,10 +4,24 @@
   "description": "first of all, kawarimidoll",
   "items": [
     {
+      "title": "ターミナルで通信量の波形を眺められるflowが良さげかも",
+      "link": "https://kawarimidoll.com/posts/202612301/",
+      "pubDate": "2026-12-30T00:00:00.000Z",
+      "contentSnippet": "ネットワークの上り下りの通信量をターミナルに波形で表示するflowの紹介です。",
+      "param": "kawarimidoll"
+    },
+    {
       "title": "ブラウザ上でER図を描いてSQLも出せるdrawDBが良さげかも",
       "link": "https://kawarimidoll.com/posts/202612291/",
       "pubDate": "2026-12-29T00:00:00.000Z",
       "contentSnippet": "ブラウザ上でER図を描いてSQLを書き出せるdrawDBの紹介です。",
+      "param": "kawarimidoll"
+    },
+    {
+      "title": "ターミナルでMacの消費電力や温度を見られるmacmonが良さげかも",
+      "link": "https://kawarimidoll.com/posts/202612292/",
+      "pubDate": "2026-12-29T00:00:00.000Z",
+      "contentSnippet": "CPU・GPU・ANEの消費電力や温度、プロセスごとの使用状況をターミナルで確認できるApple Silicon Mac用モニタmacmonの紹介です。",
       "param": "kawarimidoll"
     },
     {
