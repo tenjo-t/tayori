@@ -4,6 +4,13 @@
   "description": "Web フロントエンド要素多めの技術ブログです。週に1度更新されます。",
   "items": [
     {
+      "title": "WebMCP の ToolManager への移行と 3 つのインターフェースへの分離",
+      "link": "https://azukiazusa.dev/blog/webmcp-tool-manager",
+      "pubDate": "2026-12-30T06:16:00.000Z",
+      "contentSnippet": "WebMCP は 2026 年 12 月の仕様改定で、従来の document.modelContext を window.toolManager・ToolSource・Tool の 3 つのインターフェースへ分離しました。この記事では、`",
+      "param": "azukiazusa"
+    },
+    {
       "title": "Redux チームによるフルスタック React フレームワーク Redux Waypoint を試してみた",
       "link": "https://azukiazusa.dev/blog/try-redux-waypoint",
       "pubDate": "2026-12-26T05:29:00.000Z",

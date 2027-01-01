@@ -4,10 +4,38 @@
   "description": "first of all, kawarimidoll",
   "items": [
     {
+      "title": "Blueskyのアカウントで使えるGitホスティングサービスTangledが良さげかも",
+      "link": "https://kawarimidoll.com/posts/202701011/",
+      "pubDate": "2027-01-01T00:00:00.000Z",
+      "contentSnippet": "BlueskyのアカウントでログインしてGitHubのようにリポジトリを公開できるTangledの紹介です。",
+      "param": "kawarimidoll"
+    },
+    {
+      "title": "クソデカ矢印で操作する場所を教えてくれるbigarrowが良さげかも",
+      "link": "https://kawarimidoll.com/posts/202612311/",
+      "pubDate": "2026-12-31T00:00:00.000Z",
+      "contentSnippet": "AIエージェントが人間に操作させる箇所を大きな矢印で示せるbigarrowの紹介です。",
+      "param": "kawarimidoll"
+    },
+    {
+      "title": "デーモンで動き続ける超高速ターミナルfelisが良さげかも",
+      "link": "https://kawarimidoll.com/posts/202612312/",
+      "pubDate": "2026-12-31T00:00:00.000Z",
+      "contentSnippet": "ウィンドウを閉じても処理が動き続けてあとから開き直せるターミナルfelisの紹介です。",
+      "param": "kawarimidoll"
+    },
+    {
       "title": "ターミナルで通信量の波形を眺められるflowが良さげかも",
       "link": "https://kawarimidoll.com/posts/202612301/",
       "pubDate": "2026-12-30T00:00:00.000Z",
       "contentSnippet": "ネットワークの上り下りの通信量をターミナルに波形で表示するflowの紹介です。",
+      "param": "kawarimidoll"
+    },
+    {
+      "title": "猫がパスワードを作ってくれるCat Passwordが良さげかも",
+      "link": "https://kawarimidoll.com/posts/202612302/",
+      "pubDate": "2026-12-30T00:00:00.000Z",
+      "contentSnippet": "猫がキーボードの上を歩いてランダムなパスワードを作るCat Passwordの紹介です。",
       "param": "kawarimidoll"
     },
     {

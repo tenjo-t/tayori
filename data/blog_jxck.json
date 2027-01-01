@@ -3,6 +3,20 @@
   "title": "blog.jxck.io",
   "items": [
     {
+      "title": "2026 年を振り返る",
+      "link": "https://blog.jxck.io/entries/2026-12-31/end-of-2026.html",
+      "pubDate": "2026-12-31T00:00:00.000Z",
+      "contentSnippet": "例年通り 2026 年を振り返る。",
+      "param": "blog_jxck"
+    },
+    {
+      "title": "2026 年の Web を振り返る",
+      "link": "https://blog.jxck.io/entries/2026-12-30/yearly-2026-summary.html",
+      "pubDate": "2026-12-30T00:00:00.000Z",
+      "contentSnippet": "mozaic.fm という Podcast では毎月、Platform と Ecosystem という 2 つのくくりで、一ヶ月の振り返りを収録している。12 月はその 1 年を振り返り、Yearly Platform と Yearly E",
+      "param": "blog_jxck"
+    },
+    {
       "title": "1Password はどうやって侵害されたのか、そこから学ぶこと",
       "link": "https://blog.jxck.io/entries/2026-12-22/1password-incident.html",
       "pubDate": "2026-12-22T00:00:00.000Z",
