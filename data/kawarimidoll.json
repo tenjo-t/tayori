@@ -4,10 +4,24 @@
   "description": "first of all, kawarimidoll",
   "items": [
     {
+      "title": "サーバーを立てずにブラウザの中でLLMを動かせるwllamaが良さげかも",
+      "link": "https://kawarimidoll.com/posts/202701021/",
+      "pubDate": "2027-01-02T00:00:00.000Z",
+      "contentSnippet": "llama.cppをWebAssemblyに載せ、サーバーを用意せずにブラウザ上でLLMを動かせるライブラリwllamaの紹介です。",
+      "param": "kawarimidoll"
+    },
+    {
       "title": "Blueskyのアカウントで使えるGitホスティングサービスTangledが良さげかも",
       "link": "https://kawarimidoll.com/posts/202701011/",
       "pubDate": "2027-01-01T00:00:00.000Z",
       "contentSnippet": "BlueskyのアカウントでログインしてGitHubのようにリポジトリを公開できるTangledの紹介です。",
+      "param": "kawarimidoll"
+    },
+    {
+      "title": "使い捨てのmacOS VMでアプリの動作を確かめられるvitroが良さげかも",
+      "link": "https://kawarimidoll.com/posts/202701012/",
+      "pubDate": "2027-01-01T00:00:00.000Z",
+      "contentSnippet": "macOSの仮想マシンをCLIから立ち上げ、アプリやコマンドを動かして捨てられるvitroの紹介です。",
       "param": "kawarimidoll"
     },
     {
